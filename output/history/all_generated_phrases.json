@@ -24945,7 +24945,399 @@
       "transliteration": "Ipsure dotneun gong-gireul neukkyeobwaseyo.",
       "category": "Mindfulness",
       "generated_at": "2026-11-28T19:07:58.403947"
+    },
+    {
+      "english": "How’s the weather treating you today?",
+      "korean": "오늘 날씨 어때, 어딜 가야 할까?",
+      "transliteration": "o-neul nal-ssi eo-tteo, eo-di-reul ga-ya hal-kka?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Is it going to drizzle later?",
+      "korean": "나중에 이슬비 올 것 같아?",
+      "transliteration": "na- jung-eu i-seul-bi ol geot ga-ta?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "The sky looks brighter than earlier.",
+      "korean": "하늘이 아까보다 훨씬 맑아졌어.",
+      "transliteration": "ha-neu-ri a-kka-bo-da hu-lssin mal-a- jyeo-sseo.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "That breeze feels so clean and cool.",
+      "korean": "저 바람, 되게 상쾌하고 시원하다.",
+      "transliteration": "jeo ba-ram, doe-gee sang-kyae- ho-go si-won-ha-da.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I’m feeling a storm coming.",
+      "korean": "뭔가 곧 비바람이 올 것 같아.",
+      "transliteration": "mwoo-nga gok bi-ba-ram-i ol geot ga-ta.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Do you hear thunder in the distance?",
+      "korean": "멀리서 천둥소리 들려?",
+      "transliteration": "meol-li-seo cheon-deung-so-ri deul-lyeo?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Looks like clear skies might hold.",
+      "korean": "구름이 좀 걷히면, 해가 오래 갈 것 같아.",
+      "transliteration": "gu-reu-mi jom geoti-hyeo-myeon, hae-ga o-reo gal geot ga-ta.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Thanks for checking in on me.",
+      "korean": "내가 괜찮은지 확인해 줘서 고마워.",
+      "transliteration": "Naega gwaenchanheunji hwaginhae jwo-seo GO-ma-wo.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I’m grateful you spoke up for me.",
+      "korean": "나를 대신해서 말해 줘서 정말 고마워.",
+      "transliteration": "Na-reul dae-shin-hae seo mal-hae jwo-seo JEONG-mal GO-ma-wo.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "That was so gentle with me.",
+      "korean": "나한테 정말 부드럽게 해 줬어.",
+      "transliteration": "Na-han-te JEONG-mal bu-deu-reop-ke hae jwoss-eo.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Let me finish, you go after.",
+      "korean": "내가 먼저 말할게, 너는 그다음에 해.",
+      "transliteration": "Nae-ga meon-jeo mal-hal-ge, neo-neun geu-da-eum-e hae.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "You handled it with calm care.",
+      "korean": "너무 차분하게 잘 챙겨 줬어.",
+      "transliteration": "Neo-mu cha-bun-hae-seo jal chaeng-gyeo jwoss-eo.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I appreciate your steady support.",
+      "korean": "늘 변함없는 응원 고마워.",
+      "transliteration": "Neul byeon-ham-eop-neun EUNG-won GO-ma-wo.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Would it help if I listened more?",
+      "korean": "내가 더 들어 주면 도움이 될까?",
+      "transliteration": "Nae-ga deo deul-eo joo-myeon dou-mi-ga doel-kka?",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I’ll say it, even if unsure",
+      "korean": "내가 확신은 없어도 말할게요",
+      "transliteration": "Nae-ga HWA-sin-eun EOB-do MAAL-hal-ge-yo",
+      "category": "Courage",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I can be scared and start",
+      "korean": "겁나도 지금 시작할 수 있어요",
+      "transliteration": "Geop-na-do JI-geum SI-jak-hal su IS-seo-yo",
+      "category": "Courage",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I will do it, imperfectly",
+      "korean": "완벽하진 않아도 해볼게요",
+      "transliteration": "Wan-byeok-ha-jin A-na-do Hae-bol-ge-yo",
+      "category": "Courage",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I won’t shrink when it matters",
+      "korean": "중요할 때는 움츠러들지 않을래요",
+      "transliteration": "Jung-yo-hal ttae-neun Eum-chu-reo-deul-ji An-eul-lae-yo",
+      "category": "Courage",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I can ask for a second chance",
+      "korean": "두 번째 기회도 구할게요",
+      "transliteration": "Du BEOt-ttae Gi-hoe-do Gu-hal-ge-yo",
+      "category": "Courage",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I’ll take one brave step forward",
+      "korean": "용기 내서 한 걸음 앞으로 가요",
+      "transliteration": "Yong-gi Nae-seo Han geol-eum A-phi-ro Ga-yo",
+      "category": "Courage",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "No more silence, I’ll speak kindly",
+      "korean": "이제는 조용히만 있지 않을게요, 다정하게 말할게요",
+      "transliteration": "I-je-neun Jo-yong-hi-man IT-ji An-eul-ge-yo, Da-jeong-hae MAAL-hal-ge-yo",
+      "category": "Courage",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I go again, even slowly.",
+      "korean": "천천히라도 다시 해요.",
+      "transliteration": "Cheoncheonhi rado dasi hae-yo.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Fail today, try tomorrow.",
+      "korean": "오늘 실패해도 내일 다시 해요.",
+      "transliteration": "Oneul silpae-hae-do nae-il dasi hae-yo.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I breathe, then continue.",
+      "korean": "숨 한번 고르고 계속해요.",
+      "transliteration": "Sum han beon gogo-go gye-sok-hae-yo.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I keep my promise to myself.",
+      "korean": "나랑 한 약속은 지켜요.",
+      "transliteration": "Narang han yaksok-eun ji-kyeo-yo.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "One page, then stop or go.",
+      "korean": "한 페이지 하고, 계속할지 정해요.",
+      "transliteration": "Han pei-ji ha-go, gye-sok-hal-ji jeong-hae-yo.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "When I fall behind, I catch up.",
+      "korean": "뒤처져도 따라잡아요.",
+      "transliteration": "Dwi-cheo-jeo-do ttara-ja-bwa-yo.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I do it while I still feel tired.",
+      "korean": "피곤해도 일단 해요.",
+      "transliteration": "Pi-gon-hae-do il-dan hae-yo.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I hold steady under pressure.",
+      "korean": "압박 속에서도 나는 중심을 잡아.",
+      "transliteration": "a-pak sok-eudo na-neun ju-sim-eul jab-a",
+      "category": "Strength",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "My willpower gets louder than doubt.",
+      "korean": "의심보다 내 의지가 더 크게 말해.",
+      "transliteration": "ui-sim-bo-da nae ui-ji-ga deo geu-keu mal-hae",
+      "category": "Strength",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I take control of the next choice.",
+      "korean": "다음 선택은 내가 잡아.",
+      "transliteration": "da-eum seon-taek-eun nae-ga jab-a",
+      "category": "Strength",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I say it, even when it’s hard.",
+      "korean": "어려워도 나는 말해.",
+      "transliteration": "eo-lyeo-wo-do na-neun mal-hae",
+      "category": "Strength",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I don’t shrink, I expand my effort.",
+      "korean": "나는 줄어들지 않고 노력의 크기를 키워.",
+      "transliteration": "na-neun jul-eo-deul-ji an-go no-ryeo-e ui keu-ki-reul ki-wo",
+      "category": "Strength",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I can be nervous and still move.",
+      "korean": "두려워도 움직일 수 있어.",
+      "transliteration": "du-reo-wo-do um-jik-il su isseo",
+      "category": "Strength",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I stand up, then breathe and continue.",
+      "korean": "일어나서 숨 한 번 고르고 계속해.",
+      "transliteration": "il-eo-na-seo sum han beon go-rru-go gye-sok-hae",
+      "category": "Strength",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Could I get a medium Americano?",
+      "korean": "미디엄 아메리카노로 한 잔 주실 수 있나요?",
+      "transliteration": "MID-ee-um ah-meh-ree-KAH-noh-ro han jan ju-shil su ee-suh-yo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Make it less bitter, please.",
+      "korean": "덜 쓰게 부탁드려도 될까요?",
+      "transliteration": "DOL SSGEH bu-tak-dyu-rye-do doel-kka-yo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I want my latte extra hot.",
+      "korean": "라떼는 더 뜨겁게 해주실래요?",
+      "transliteration": "LA-ttte-neun deo TTU-gehp-ge hae-ju-shil-lae-yo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Is there Wi-Fi for customers?",
+      "korean": "손님용 와이파이 써도 돼요?",
+      "transliteration": "SON-nim-yong wAI-pAI sseo-do dwae-yo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "What time do the pastries sell out?",
+      "korean": "베이커리 빵은 몇 시쯤 다 팔려요?",
+      "transliteration": "BAY-kuh-ree ppan-eun myeot shi-jjeum da pal-lyeo-yo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I’ll take two cinnamon rolls.",
+      "korean": "시나몬 롤 두 개 포장해 주세요.",
+      "transliteration": "si-nah-mon rol tu kae po-jang-hae ju-seh-yo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Do you bake bread in-house?",
+      "korean": "여기서 직접 빵을 굽나요?",
+      "transliteration": "Yeo-gi-seo jik-jeop ppan-eul gup-na-yo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I think I'm having a stroke.",
+      "korean": "뇌졸중 같아요, 확인해 주세요.",
+      "transliteration": "noJOL-jung gat-a-yo, HWAIn-hae ju-se-yo.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "My arm suddenly feels heavy.",
+      "korean": "갑자기 팔이 무거워졌어요.",
+      "transliteration": "gap-ja-gi pa-ri mu-geo-wo-jyeo-sseo-yo.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "My speech feels slurred, help.",
+      "korean": "말이 어눌해진 것 같아요, 도와주세요.",
+      "transliteration": "ma-ri eo-nul-hae-jin geot gat-a-yo, DO-wa-joo-se-yo.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "I'm confused and can't think straight.",
+      "korean": "너무 혼란스러워요, 정신이 잘 안 돌아요.",
+      "transliteration": "neo-mu hon-ran-seu-royo, JEONG-shin-i jal an do-ra-yo.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "My vision is suddenly blurry.",
+      "korean": "갑자기 시야가 흐려졌어요.",
+      "transliteration": "gap-ja-gi shi-ya-ga hu-ryeo-jyeo-sseo-yo.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Severe headache, not like usual.",
+      "korean": "엄청 심한 두통이에요, 평소랑 달라요.",
+      "transliteration": "eom-cheong sim-han du-tong-i-e-yo, pyeong-so-rang dal-la-yo.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "My neck is stiff, please check.",
+      "korean": "목이 뻣뻣해요, 확인해 주세요.",
+      "transliteration": "mok-i ppas-ppas-hae-yo, HWAIn-hae ju-se-yo.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Is there a price for card members?",
+      "korean": "카드로 결제하면 할인이 되나요?",
+      "transliteration": "kadeuro gyejeseumyeon halka ni dwaenayo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Can I pay with cash or card?",
+      "korean": "현금이나 카드 결제도 가능해요?",
+      "transliteration": "hyeongeumina kadeu gyejedo ganeunghaeyo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Do you have a lower price today?",
+      "korean": "오늘은 더 좋은 가격 없어요?",
+      "transliteration": "oneul-eun deo joeun gyeokag eops-eoyo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Is this the best deal you can do?",
+      "korean": "이게 지금 가능한 최선의 조건이에요?",
+      "transliteration": "ige jigeum ganeunghan choeseon-ui jo geosseoyo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Can I get a receipt with details?",
+      "korean": "영수증에 품목이 자세히 나오나요?",
+      "transliteration": "yeongsujeung-e pummogi jasehi naonayo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "How much is it after discount?",
+      "korean": "할인 적용하면 얼마예요?",
+      "transliteration": "halin jeopgakhwa myecheyeyo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T19:34:22.913594"
+    },
+    {
+      "english": "Do you charge extra for gift wrapping?",
+      "korean": "선물 포장 비용 따로 있어요?",
+      "transliteration": "seonmul pojang biyong ttaro isseoyo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T19:34:22.913594"
     }
   ],
-  "last_updated": "2026-11-28T19:07:58.403947"
+  "last_updated": "2026-11-29T19:34:22.913594"
 }
