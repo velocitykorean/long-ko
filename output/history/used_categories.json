@@ -647,7 +647,39 @@
     {
       "category": "Shopping & Prices",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-29T19:34:22.934576"
+  "last_updated": "2026-12-01T00:22:04.415898"
 }
