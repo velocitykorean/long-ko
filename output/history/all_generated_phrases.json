@@ -26121,7 +26121,399 @@
       "transliteration": "meomchYaDa ga Deo daJeongHaGe malhaeYo",
       "category": "Patience",
       "generated_at": "2026-12-02T09:24:52.214929"
+    },
+    {
+      "english": "Say yes, then take the shot",
+      "korean": "고개를 끄덕이고, 그 다음 행동해",
+      "transliteration": "Gogeul kkeodukigo, geu daeum haengdonghae",
+      "category": "Success",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Focus on the next right thing",
+      "korean": "다음에 옳은 걸 하나만 하세요",
+      "transliteration": "Daeume olh-eun geol hana man haseyo",
+      "category": "Success",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Success loves your daily courage",
+      "korean": "성공은 매일의 용기를 좋아해요",
+      "transliteration": "Seonggong-eun maeil-ui yonggireul joahaeyo",
+      "category": "Success",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Make a plan, then simplify it",
+      "korean": "계획은 세우고, 단순하게 가요",
+      "transliteration": "Gyehoek-eun seougo, dansunghage gayo",
+      "category": "Success",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Turn pressure into clean focus",
+      "korean": "압박을 맑은 집중으로 바꿔요",
+      "transliteration": "Apbak-eul malk-eun jibjun-euro bakkwoyo",
+      "category": "Success",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Ask, act, and learn fast",
+      "korean": "물어보고, 해보고, 바로 배우세요",
+      "transliteration": "Mureobogo, haebogo, baro baeuseyo",
+      "category": "Success",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Choose one skill to level up",
+      "korean": "한 가지 기술을 골라 올려요",
+      "transliteration": "Han gaji gisul-eul gol-a ollyeo yo",
+      "category": "Success",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Way to go, you really nailed it",
+      "korean": "잘했어, 진짜 해냈네",
+      "transliteration": "jalhaess-eo, jin-jja hae-naesse-ne",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Cheers to the roast party tonight!",
+      "korean": "오늘 불판 파티, 건배!",
+      "transliteration": "oneul bulpan pati, geonbae!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Your toast speech was amazing, seriously",
+      "korean": "방금 한 축사 진짜 멋졌어",
+      "transliteration": "banggeum han chuk-sa jin-jja meosyeoss-eo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I’m so happy you’re here with us",
+      "korean": "여기 와줘서 너무 고마워, 우리랑 같이라서",
+      "transliteration": "yeogi wa-jwo-sseo neomu go-mawo, uri-rang gachi-ra-seo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Let’s get the confetti going right now",
+      "korean": "지금 바로 색종이 뿌리자",
+      "transliteration": "jigeum baro saek-jong-i ppu-ri-ja",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "You earned this win, celebrate hard",
+      "korean": "이번 승리는 네가 만든 거야, 실컷 즐겨",
+      "transliteration": "ibeon seung-ni-neun nega mandeun geoya, sil-kkeot jeul-gyeo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Happy engagement, you’re glowing today",
+      "korean": "약혼 축하해, 오늘 진짜 반짝여",
+      "transliteration": "yak-hon chuk-hae, oneul jin-jja ban-jjak-yeo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "How do I get to this place?",
+      "korean": "여기까지 어떻게 가요?",
+      "transliteration": "yeogi-kkaji eotteoke gayo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I think I'm lost, sorry.",
+      "korean": "길을 잃었어요, 죄송해요.",
+      "transliteration": "gireul ilheosseoyo, jwesonghaeyo.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Is there a left turn shortcut?",
+      "korean": "왼쪽으로 빨리 가는 길 있어요?",
+      "transliteration": "oenjjog-euro ppalli ganeun gil isseoyo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Which side of the street?",
+      "korean": "길 건너서 가야 해요?",
+      "transliteration": "gil geonneoseo gaya haeyo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Do I pass a convenience store?",
+      "korean": "편의점 지나가요?",
+      "transliteration": "pyeon-ui-jeom jina-gayo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "What’s the nearest crosswalk?",
+      "korean": "가장 가까운 횡단보도 어디예요?",
+      "transliteration": "gajang gakka-un hoengdan-bodo eodi-yeoyo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Can you point me straight ahead?",
+      "korean": "그쪽으로 쭉 가면 돼요?",
+      "transliteration": "geujjog-euro jjuk gamyeon dwaeyo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Let s confirm priorities before we start",
+      "korean": "시작하기 전에 우선순위를 확인하자.",
+      "transliteration": "Si-jak-ha-gi jeon-e woo-sun-soo-ri-reul hwa-in-ha-ja.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Do we need a fallback if it fails?",
+      "korean": "만약에 차질 생기면 대안도 같이 정할까?",
+      "transliteration": "Man-yak-e cha-jil saeng-gi-myeon dae-an-do ga-chi jeong-hal-kka?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "What should we do first, honestly?",
+      "korean": "솔직히 우리는 뭘 먼저 해야 할까?",
+      "transliteration": "Sol-jik-hi u-ri-neun mwol meon-jeo hae-ya hal-kka?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Can you check the timeline with me?",
+      "korean": "내가 생각한 일정이 맞는지 같이 봐줄래?",
+      "transliteration": "Nae-ga saeng-gak-han il-jeong-i mat-neun-ji ga-chi bwa-jul-lae?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Let s reserve time for travel buffers",
+      "korean": "이동 시간은 여유 있게 잡아두자.",
+      "transliteration": "I-dong si-gan-eun yeo-yoo it-ge jab-a-du-ja.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Who will handle each part, exactly?",
+      "korean": "각자 누가 어떤 부분을 맡을지 정하자.",
+      "transliteration": "Gak-ja nu-ga eo-tteon bu-boon-eul mat-eul-ji jeong-ha-ja.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I want milestones, not just dates",
+      "korean": "날짜보다 중간 목표를 먼저 잡고 싶어.",
+      "transliteration": "Nal-jja-bo-da jung-gan mok-pyo-reul meon-jeo jab-go sip-eo.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Confirm this is your main purpose",
+      "korean": "이게 네가 하려는 가장 큰 목적 맞아?",
+      "transliteration": "IGE NEGA HARYEO-NEUN GAJANG KEUN MOKJEOK MANHA?",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "State your intention, then start",
+      "korean": "의도를 말해, 그리고 시작하자.",
+      "transliteration": "UI-DO-REUL MALHE, GEURIGO SIJAKHAJA",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "What outcome are you aiming for?",
+      "korean": "어떤 결과를 목표로 해?",
+      "transliteration": "EOTTEON GYEOLGWA-REUL MOKPYORO HAE?",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Give me the real reason now",
+      "korean": "지금 진짜 이유가 뭐야?",
+      "transliteration": "JIGEUM JINJJA IU-JA MWEOYA?",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I’m doing this to save time",
+      "korean": "난 시간을 아끼려고 이래.",
+      "transliteration": "NAN SIGAN EKKI-ryeogo IRE",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "This meeting has a clear purpose",
+      "korean": "이 회의는 목적이 분명해.",
+      "transliteration": "I HOEUI-NEUN MOKJEOG-I BUNMYEONGHAE",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Help me understand your intent",
+      "korean": "네 의도가 정확히 뭐야, 알려줘.",
+      "transliteration": "NE UI-DO-GA JEONGHWAKHI MWEOYA, AL-RYEOJWO",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I wind down by journaling gratitude.",
+      "korean": "감사한 일을 적으며 마음을 달래요.",
+      "transliteration": "Gam-sa-han il-eul jeog-eum-myeo ma-eum-eul dal-rae-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I go cycling along the river.",
+      "korean": "강변을 따라 자전거 타러 가요.",
+      "transliteration": "Gang-byeon-eul ttara ja-jeon-geo ta-reo ga-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I practice breathwork before sleep.",
+      "korean": "잠들기 전에 호흡 명상을 해요.",
+      "transliteration": "Jam-deul-gi jeon-e ho-hup myeong-sang-eul hae-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I try Korean cooking shows at night.",
+      "korean": "밤에는 한국 요리 프로그램을 봐요.",
+      "transliteration": "Bam-eun nHan-guk yo-ri peu-ro-geu-raem-eul bwa-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I read short comics in Korean.",
+      "korean": "한국어로 짧은 웹툰을 읽어요.",
+      "transliteration": "Han-guk-eo-ro jjap-eun web-toon-eul il-geo-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I make time for sketching hands.",
+      "korean": "손을 그리며 시간을 보내요.",
+      "transliteration": "Son-eul geu-ri-myeo si-gan-eul bo-nae-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I play virtual tennis for fun.",
+      "korean": "재미로 온라인 테니스를 해요.",
+      "transliteration": "Jae-mi-ro on-la-in te-ni-seu-reul hae-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Hi, can you answer your phone?",
+      "korean": "안녕하세요, 전화 받으실 수 있어요?",
+      "transliteration": "Annyeonghaseyo, jeonhwa badeusil su isseoyo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I tried calling, it went to voicemail.",
+      "korean": "전화했는데 통화가 안 돼서 음성사서함으로 갔어요.",
+      "transliteration": "Jeonhwahaetneunde tonghwaga an dwaeseo eumsengasaseohamuro gasseoyo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "When can I reach you today?",
+      "korean": "오늘 언제 전화 드릴 수 있어요?",
+      "transliteration": "Oneul eonjeonhwa drill su isseoyo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Please save my number, thanks!",
+      "korean": "내 번호 저장해 주세요, 고마워요.",
+      "transliteration": "Nae beonho jeojanghae juseyo, gomawoyo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "I need to confirm our appointment.",
+      "korean": "약속 시간 확인 좀 부탁드릴게요.",
+      "transliteration": "Yaksok sigan hwagin jom butakdeurilgeyo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Did I catch you at work?",
+      "korean": "일하는 중이었나요, 전화 걸었어요.",
+      "transliteration": "Irunhane jungieosseunayo, jeonhwa georeosseoyo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Could we move the call to later?",
+      "korean": "통화 시간을 조금 뒤로 미룰 수 있을까요?",
+      "transliteration": "Tonghwasiganeun jom dwiro mirul su isseulkkayo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Slow down, steady heart beats",
+      "korean": "천천히, 마음의 박자를 맞춰요",
+      "transliteration": "chONchAni, maeumE BOgiJaRul majChwEoyo",
+      "category": "Balance",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Balance talking, then listening",
+      "korean": "말은 반만, 듣기는 더 크게 해요",
+      "transliteration": "maReuN bANmAN, deuNgiNeun deo geuKe gehaeyo",
+      "category": "Balance",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Make room for silence too",
+      "korean": "가끔은 침묵도 선택해요",
+      "transliteration": "gAKkeumeun chimukTo sEonTaekhaeyo",
+      "category": "Balance",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Keep your body relaxed, focus",
+      "korean": "몸은 풀고, 집중은 단단히 해요",
+      "transliteration": "momEun pulko, jipchungUn dandanhi haeyo",
+      "category": "Balance",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Choose fairness in every decision",
+      "korean": "결정할 땐 공정함을 챙겨요",
+      "transliteration": "gyeoLJeonghal ttaen gongjUngHamU l chaengGyEoyo",
+      "category": "Balance",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Trade perfection for steady balance",
+      "korean": "완벽보다는 균형을 먼저 잡아요",
+      "transliteration": "wanbyokBoDaNeun gyunhyeongEul meonJeo jabayo",
+      "category": "Balance",
+      "generated_at": "2026-12-03T13:55:50.431913"
+    },
+    {
+      "english": "Even your breath before you text",
+      "korean": "문자 보내기 전에 숨을 한 번 고르세요",
+      "transliteration": "munja ponegi jeonE sumeul han beon goreuseyo",
+      "category": "Balance",
+      "generated_at": "2026-12-03T13:55:50.431913"
     }
   ],
-  "last_updated": "2026-12-02T09:24:52.214929"
+  "last_updated": "2026-12-03T13:55:50.431913"
 }
