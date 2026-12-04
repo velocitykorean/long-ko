@@ -743,7 +743,39 @@
     {
       "category": "Balance",
       "date": "2026-12-03"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-04"
     }
   ],
-  "last_updated": "2026-12-03T13:55:50.450208"
+  "last_updated": "2026-12-04T19:55:11.398334"
 }
