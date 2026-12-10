@@ -903,7 +903,39 @@
     {
       "category": "Motivation",
       "date": "2026-12-08"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-08T22:39:56.125676"
+  "last_updated": "2026-12-10T01:46:06.559975"
 }
