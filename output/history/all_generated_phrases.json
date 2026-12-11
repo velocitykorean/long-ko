@@ -28865,7 +28865,399 @@
       "transliteration": "jeonhwa-hal ga-jang jo-eun si-gan mun-ja-ro bonae ju-se-yo.",
       "category": "Phone Calls & Messages",
       "generated_at": "2026-12-10T01:46:06.543910"
+    },
+    {
+      "english": "Let’s lock the date and time.",
+      "korean": "날짜와 시간을 확정하자,",
+      "transliteration": "naljja-wa siganeul hwaksan-haja,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "We need a solid plan B.",
+      "korean": "플랜 B도 확실히 정해두자,",
+      "transliteration": "peulraen bi-do hwaksirhi jjehaedujja,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "What’s the deadline for decisions?",
+      "korean": "결정을 내릴 마감이 언제야,",
+      "transliteration": "gyeoljeongeul naeril magami eonjeya,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Let’s decide the order of tasks.",
+      "korean": "일 순서를 먼저 정하자,",
+      "transliteration": "il sunseoreul meonjeo jjeonghaja,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Who will coordinate the details?",
+      "korean": "세부 일정은 누가 조율할까,",
+      "transliteration": "sebu iljeongeun nuga joyul-halkka,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can we draft a simple schedule?",
+      "korean": "간단한 일정표부터 같이 짜볼까,",
+      "transliteration": "gandanhan iljeontbo-buteo gachi jjabollkka,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Let’s budget for surprises too.",
+      "korean": "예상 밖 비용도 예산에 넣자,",
+      "transliteration": "yesang bak biyongdo yesaneenajja,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Why does this matter to you?",
+      "korean": "이게 왜 당신에게 중요해요?",
+      "transliteration": "Ige wae dangsinege jungsimhaeyo?",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I’m learning for real-life results.",
+      "korean": "전 진짜 결과를 위해 배우고 있어요.",
+      "transliteration": "Jeon jinjja gyeolgwareul wihae baeugo isseoyo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "What’s your practical reason today?",
+      "korean": "오늘 당장 이유가 뭐예요?",
+      "transliteration": "Oneul dangjang iyuga mwoyeyo?",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I need clarity before I decide.",
+      "korean": "결정하기 전에 목적이 필요해요.",
+      "transliteration": "Gyeoljeonghagi jeone mokjog-i piryohaeyo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "What outcome do you expect?",
+      "korean": "어떤 결과를 기대해요?",
+      "transliteration": "Eotteon gyeolgwareul gidaehaeyo?",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Let’s match our goals for today.",
+      "korean": "오늘 목표를 맞춰보자.",
+      "transliteration": "Oneul mopyoreul matchwojja.",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Keep the purpose in mind, please.",
+      "korean": "목적을 꼭 마음에 두세요.",
+      "transliteration": "Mokjogeul kko maume deuseyo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I make room for okay feelings.",
+      "korean": "괜찮은 감정이 올 자리를 만들어요.",
+      "transliteration": "gwaenchanheun gamjeongi ol jarireul mandeureoyo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I trade urgency for inner safety.",
+      "korean": "급함을 내 안의 안전으로 바꿔요.",
+      "transliteration": "geupameul nae anui anjeong-euro bakkwoyo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "My pace is allowed to be slow.",
+      "korean": "내 속도는 천천히여도 괜찮아요.",
+      "transliteration": "nae sogdoneun cheoncheonhi-eodo gwaenchanayo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I listen before I answer.",
+      "korean": "대답하기 전에 먼저 들어요.",
+      "transliteration": "daedap-hagi jeon-e m meonjeo deul-eoyo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I soften my focus, not my standards.",
+      "korean": "기준은 지키되, 집중은 부드럽게 해요.",
+      "transliteration": "gijuneun jikide but, jipjungeun budeureopge haeyo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I trust my timing, step by step.",
+      "korean": "내 타이밍을 믿고 한 걸음씩 가요.",
+      "transliteration": "nae taimingeul mitgo han georeumssik gayo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I let kindness interrupt my spiral.",
+      "korean": "내가 무너지려 할 때, 친절이 끼어들어요.",
+      "transliteration": "naega muneojiryeo hal ttae, chinjeol-i kkiyeodeureoyo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I want to deposit money by mobile.",
+      "korean": "모바일로 입금하고 싶은데요.",
+      "transliteration": "MO-baiL-lo IP-geum-hae-do si-peun-de-yo",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can I pay bills at this bank?",
+      "korean": "여기서 공과금 낼 수 있어요?",
+      "transliteration": "YEO-gi-seo GONG-gwa-geum naL su i-sseo-yo",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Is there a fee for cashing out?",
+      "korean": "현금 인출할 때 수수료가 있나요?",
+      "transliteration": "HYUN-geum IN-chu-hal ttae SU-su-ryo-ga i-sna-yo",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I need a cashier's check.",
+      "korean": "수표로 발행해 주실 수 있어요?",
+      "transliteration": "SU-pyo-ro bal-haeng-hae ju-shil su i-sseo-yo",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "How do I stop a card payment?",
+      "korean": "카드 결제를 취소하려면 어떻게 해요?",
+      "transliteration": "KA-deu gyeol-je-reul chi-so-hae-ryeo-myeon eo-tteo-ke hae-yo",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "My ATM receipt didn't print.",
+      "korean": "현금인출 영수증이 안 나왔어요.",
+      "transliteration": "HYUN-geum-in-chu YOUNG-su-jeung-i an na-wa-sseo-yo",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can you check my transaction history?",
+      "korean": "거래 내역 확인해 주실 수 있어요?",
+      "transliteration": "GEO-rae nae-yeok hwa-in-hae ju-shil su i-sseo-yo",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I’ll take the set meal, please.",
+      "korean": "정식으로 하나 주세요.",
+      "transliteration": "Jŏngsik-euro hana juseyo.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can I order from the counter?",
+      "korean": "카운터에서 주문해도 되나요?",
+      "transliteration": "Kaunteo-eseo jumun-haedo doNayo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "What’s the quickest lunch here?",
+      "korean": "여기서 가장 빨리 나오는 메뉴가 뭐예요?",
+      "transliteration": "Yogi-seo gajang ppal-li na-oneun menyuga mwoyeyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can I make it vegetarian?",
+      "korean": "채식으로 바꿀 수 있어요?",
+      "transliteration": "Chae-sik-euro bakkul su isseoyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Do you have a rice bowl?",
+      "korean": "밥 덮밥 있나요?",
+      "transliteration": "Bap deopbap inneyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can I add extra noodles?",
+      "korean": "면 추가 가능할까요?",
+      "transliteration": "Myeon chu-ga ka-neung-hal-kka-yo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Do you have less oil, please?",
+      "korean": "기름을 덜 넣어주실 수 있어요?",
+      "transliteration": "Gireum-eul dŏl nŏ-eoju-shil su isseoyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Date idea, movie or arcade?",
+      "korean": "데이트 아이디어인데, 영화 볼까 아니면 아케이드 갈까?",
+      "transliteration": "Dei-teu a-i-dee-eo-in-de, YOUNG-hwa bool-kka a-ni-myeon a-kei-deu gal-kka?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Tell me the worst date story.",
+      "korean": "네 최악의 데이트 얘기 들려줘.",
+      "transliteration": "Ne CHOE-AK-ui dei-teu yae-gi deul-eo-jwo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I’m craving your favorite comfort snack.",
+      "korean": "너가 좋아하는 편한 간식 생각나.",
+      "transliteration": "Neo-ga jo-a-ha-neun pyeon-han GAN-sik saeng-gak-na.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Let’s do something spontaneous tonight.",
+      "korean": "오늘 밤은 그냥 즉흥적으로 해보자.",
+      "transliteration": "O-neul bam-eun geu-nyang JEUNG-heung-jeu-ro h ae-bo-ja.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I love how you flirt so naturally.",
+      "korean": "너 진짜 자연스럽게 플러트해서 좋다.",
+      "transliteration": "Neo JIN-jja ja-yeon-seu-reop-geu peul-leu-teu-hae-seo jo-ta.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Wait, you’re actually adorable.",
+      "korean": "잠깐, 너 진짜 귀엽다.",
+      "transliteration": "Jam-kkkan, neo jin-jja gwi-yeop-da.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can we make plans for next week?",
+      "korean": "다음 주에 약속 잡을 수 있어?",
+      "transliteration": "Da-eum juu-e yae-yak-sok jab-eul su i-sseo?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I feel dizzy, please help.",
+      "korean": "어지러워요, 좀 도와주세요.",
+      "transliteration": "eo-jeo-ryeo-wo-yo, jom do-wa-joo-se-yo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "My stomach hurts badly.",
+      "korean": "배가 많이 아파요.",
+      "transliteration": "bae-ga ma-ni a-pa-yo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "I need urgent care now.",
+      "korean": "지금 바로 응급 진료가 필요해요.",
+      "transliteration": "ji-geum ba-ro eung-geup jin-ryo-ga pi-ryo-heo-yo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can you check my blood sugar?",
+      "korean": "혈당을 좀 재볼 수 있을까요?",
+      "transliteration": "hyeol-dang-eul jom jae-bol su i-sseul-kka-yo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Do I need stitches?",
+      "korean": "꿰매야 할 상처인가요?",
+      "transliteration": "kkoe-mae-ya hal sang-cher-i-na-yo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "The wound is getting worse.",
+      "korean": "상처가 점점 더 심해져요.",
+      "transliteration": "sang-cheo-ga jeom-jeom deo sim-hae-jyeo-yo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can you write a referral?",
+      "korean": "진료 의뢰서 써주실 수 있어요?",
+      "transliteration": "jin-ryo ui-ryeo-seo sseo-joo-shil su i-sseo-yo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Where is the ticket machine?",
+      "korean": "티켓 판매기가 어디 있어요?",
+      "transliteration": "Tiket panmaegIga eodie isseoyo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Can I pay with my card?",
+      "korean": "카드로 결제할 수 있어요?",
+      "transliteration": "Kadeuro gyeoljehal su isseoyo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Does this bus have Wi-Fi?",
+      "korean": "이 버스에 와이파이 돼요?",
+      "transliteration": "I beoseu-e waipai dwaeyo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Is the next stop close?",
+      "korean": "다음 정류장, 가깝나요?",
+      "transliteration": "Daeum jeongnyujang, gakkkana yo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "How long does this ride take?",
+      "korean": "이 노선, 얼마나 걸려요?",
+      "transliteration": "I noseon, eolmana geollyeoyo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Which direction is downtown?",
+      "korean": "시내는 어느 방향이에요?",
+      "transliteration": "Sinaeneun eoneu banghyang-ieyo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T04:44:22.981176"
+    },
+    {
+      "english": "Tell me the route to my stop",
+      "korean": "제 정류장까지 어떻게 가요?",
+      "transliteration": "Je jeongnyujangkkaji eotteoke gayo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T04:44:22.981176"
     }
   ],
-  "last_updated": "2026-12-10T01:46:06.543910"
+  "last_updated": "2026-12-11T04:44:22.981176"
 }
