@@ -967,7 +967,39 @@
     {
       "category": "Public Transportation",
       "date": "2026-12-11"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-12"
     }
   ],
-  "last_updated": "2026-12-11T04:44:23.001655"
+  "last_updated": "2026-12-12T04:31:02.413609"
 }
