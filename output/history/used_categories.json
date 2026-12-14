@@ -1031,7 +1031,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-13"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-14"
     }
   ],
-  "last_updated": "2026-12-13T03:17:21.874727"
+  "last_updated": "2026-12-14T02:42:02.558669"
 }
