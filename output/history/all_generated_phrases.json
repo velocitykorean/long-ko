@@ -30433,7 +30433,399 @@
       "transliteration": "Oneul-eun saeg-kkwa-man mu-deu-bo-deu-buteo man-deul-eo-bwa-yo",
       "category": "Creativity",
       "generated_at": "2026-12-14T02:42:02.537744"
+    },
+    {
+      "english": "Hope feels like a warm yes",
+      "korean": "희망은 따뜻한 예 같은 느낌이에요",
+      "transliteration": "huimang-eun ttautteuhan ye gat-eun neukkimeodeyo",
+      "category": "Hope",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Hope, come back, I’m here",
+      "korean": "희망아 돌아와 줘, 나 여기 있어",
+      "transliteration": "huimang-a dorawa jwwo, na yeogi isseo",
+      "category": "Hope",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I hold hope, not perfect plans",
+      "korean": "완벽한 계획 말고 희망을 잡아요",
+      "transliteration": "wanbyeokhan gyehoek malgo huimangeul jabayo",
+      "category": "Hope",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Hope nudges me toward the door",
+      "korean": "희망이 날 문 쪽으로 살짝 밀어줘요",
+      "transliteration": "huimang-i nal mun jjog-euro saljjak mireojwoyo",
+      "category": "Hope",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "When I doubt, hope keeps showing",
+      "korean": "의심이 와도 희망은 계속 나타나요",
+      "transliteration": "uisim-i awado huimang-eun gyesok natana-nayo",
+      "category": "Hope",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Hope makes tomorrow less scary",
+      "korean": "희망 덕분에 내일이 덜 무서워요",
+      "transliteration": "huimang deokbune naeil-i deol museumwoyo",
+      "category": "Hope",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I can try again, says hope",
+      "korean": "희망이 말해요, 다시 해봐도 돼",
+      "transliteration": "huimang-i malhaeyo, dasi haebwa-do dwae",
+      "category": "Hope",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I’ll wait, but I won’t freeze.",
+      "korean": "기다려도 얼지 않을 거야.",
+      "transliteration": "KIDaRyeo-do eolji anheul geoya.",
+      "category": "Patience",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Take the next step, slowly.",
+      "korean": "다음 한 걸음만 천천히 가자.",
+      "transliteration": "DAEum han georeumman CHEONcheoni gaja.",
+      "category": "Patience",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Good things need steady effort.",
+      "korean": "좋은 건 꾸준함으로 와.",
+      "transliteration": "JOheun geon KKUJUNHAMeu-ro wa.",
+      "category": "Patience",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "When I’m stuck, I breathe first.",
+      "korean": "막히면, 먼저 숨부터 쉬어.",
+      "transliteration": "MAKhi-myeon, MEONjeo SUM-buteo swi-eo.",
+      "category": "Patience",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I can pause and keep working.",
+      "korean": "멈췄다가도 계속 해.",
+      "transliteration": "MEOMCHWIT-da-ga-do GESEOK hae.",
+      "category": "Patience",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I’ll trust my pace, not panic.",
+      "korean": "내 속도를 믿어, 급해하지 말고.",
+      "transliteration": "NAE so-kdo-reul MIDEo, GUPhae-haji mal-go.",
+      "category": "Patience",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I’ll finish, even if it takes.",
+      "korean": "시간 좀 걸려도 끝낼 거야.",
+      "transliteration": "SIgan jom geol-yeo-do KKEun-nael geoya.",
+      "category": "Patience",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Love, I’m here, fully present.",
+      "korean": "사랑아, 나 지금 여기 있어, 온전히.",
+      "transliteration": "sarang-a, na jigeum yeogi isseo, ONJEONHI.",
+      "category": "Love",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Tell me what you need most.",
+      "korean": "지금 제일 필요한 게 뭐야, 말해줘.",
+      "transliteration": "jigeum jeil pilyo an ge mwo-ya, MALHEOJWO.",
+      "category": "Love",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I’ll listen, then choose gentleness.",
+      "korean": "듣고 나서, 부드럽게 말할게.",
+      "transliteration": "deutgo naseo, BUDUREOPGE malhalge.",
+      "category": "Love",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Let’s slow down and breathe together.",
+      "korean": "우리 천천히 숨 쉬자.",
+      "transliteration": "uri CHEONCHEONHI sum swija.",
+      "category": "Love",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I’m proud of you today, too.",
+      "korean": "오늘도 너 정말 잘했어.",
+      "transliteration": "oneuldo neo jeongmal jalesseo.",
+      "category": "Love",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I’ll protect our peace, always.",
+      "korean": "우리 평화를 지킬게, 언제나.",
+      "transliteration": "uri pyeonghwareul jikilge, 언제나.",
+      "category": "Love",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Hold on, I’m not going anywhere.",
+      "korean": "괜찮아, 나 여기 있어, 계속.",
+      "transliteration": "gwaenchanha, na yeogi isseo, GYESOK.",
+      "category": "Love",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I feel joy in small moments",
+      "korean": "작은 순간에서 기쁨을 느껴요",
+      "transliteration": "jak-eun sun-gan-e-seo GIB-beum-eul neukkyeo-yo",
+      "category": "Joy",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "My day gets brighter when I smile",
+      "korean": "내가 웃으면 하루가 더 환해져요",
+      "transliteration": "nae-ga ut-eumyeon ha-ru-ga deo HWA-nhae- jyeo-yo",
+      "category": "Joy",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Today, I speak with warmth",
+      "korean": "오늘은 따뜻하게 말할게요",
+      "transliteration": "o-neul-eun DDA-ttut-hae-ge mal-hal-ge-yo",
+      "category": "Joy",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I celebrate progress, not pressure",
+      "korean": "성적보다 과정을 기뻐해요",
+      "transliteration": "seong-jeok-bo-da gwa-jeong-eul GI-beo-hae-yo",
+      "category": "Joy",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "That simple compliment lifted me",
+      "korean": "그 칭찬 하나가 나를 띄워줬어요",
+      "transliteration": "geu CHING-chan ha-na-ga na-reul ti-wuh-jwoss-eo-yo",
+      "category": "Joy",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I keep my voice gentle, always",
+      "korean": "항상 목소리를 부드럽게 해요",
+      "transliteration": "hang-sang mok-so-ri-reul BU-deu-reop- ge hae-yo",
+      "category": "Joy",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Good music makes my mood brighter",
+      "korean": "좋은 음악 들으면 기분이 좋아져요",
+      "transliteration": "jo-eun eum-ak deur-eu-myeon GI-bu-ni jo-a-jyeo-yo",
+      "category": "Joy",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I join the chant with respect.",
+      "korean": "정중하게 노래나 구호에 함께해요.",
+      "transliteration": "jeong-jung-ha-ge NO-reu-na gu-ho-e ham-kke-hae-yo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I shake hands, then bow slightly.",
+      "korean": "악수하고 나서 가볍게 인사해요.",
+      "transliteration": "ak-su-ha-go na-seo ga-yeo-beok-ke IN-sa-hae-yo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I accept with both hands, quietly.",
+      "korean": "조용히 두 손으로 받아요.",
+      "transliteration": "jo-yong-hi du son-eu-ro ba-bu-eo-yo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I keep my voice low during prayers.",
+      "korean": "기도할 때 목소리를 낮춰요.",
+      "transliteration": "gi-do-hal ttae mok-so-ri-reul na-chweo-yo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Before leaving, I thank everyone once.",
+      "korean": "나가기 전에 모두에게 한 번 더 감사해요.",
+      "transliteration": "na-ga-gi jeon-e mo-du-e-ge han beon deo gam-sa-hae-yo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I bring a thoughtful snack for tea time.",
+      "korean": "차 마실 때 먹을 거를 조금 챙겨가요.",
+      "transliteration": "cha ma-sil ttae meo-ggil geo-reul jo-geum chaeng-gyeo-ga-yo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I watch the older folks first.",
+      "korean": "어르신들 먼저 보면서 따라 해요.",
+      "transliteration": "eo-reu-shin-deul meo- jjeo b o-myeo-seo tta-ra hae-yo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Grow by learning from mistakes.",
+      "korean": "실수에서 배우며 성장해요.",
+      "transliteration": "s il su e se o bae uwo myeo seong jang hae yo",
+      "category": "Growth",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "One tough day? Speak gently to self.",
+      "korean": "힘든 날엔 스스로에게 다정하게 말해요.",
+      "transliteration": "him deun nal en seu seuro ge da jeong ha ge mal hae yo",
+      "category": "Growth",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Stretch your Korean, even awkwardly.",
+      "korean": "서툴러도 한국어를 더 내보내 보세요.",
+      "transliteration": "seo thu l re do han gu geo reul deo nae bo nae bo se yo",
+      "category": "Growth",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Save energy for what matters.",
+      "korean": "중요한 데에 에너지를 써요.",
+      "transliteration": "jung yo han de e e neo ji reul sseo yo",
+      "category": "Growth",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Change one small habit tonight.",
+      "korean": "오늘 밤 하나만 작은 습관을 바꿔요.",
+      "transliteration": "o neun bam ha na man jak eun seu p gwan eul ba k kwo yo",
+      "category": "Growth",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Practice speaking when your brain resists.",
+      "korean": "거부감이 들어도 말해 보세요.",
+      "transliteration": "geo bu gam i deu le o do mal hae bo se yo",
+      "category": "Growth",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Turn confusion into a question.",
+      "korean": "헷갈리면, 바로 질문으로 바꿔요.",
+      "transliteration": "het gal li myeon, ba ro jeol mun eul ba k kwo yo",
+      "category": "Growth",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Can I get a cappuccino to go?",
+      "korean": "테이크아웃으로 카푸치노 한 잔 주세요.",
+      "transliteration": "Teik- UI-tu-ro ka- Poo- chi-no han jan joo-se-yo.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Do you have gluten-free options today?",
+      "korean": "오늘 글루텐 프리 옵션 있어요?",
+      "transliteration": "O-neul geul-lo-ten pre- op-shin is-seo-yo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Could I taste the blueberry jam?",
+      "korean": "블루베리 잼 맛볼 수 있을까요?",
+      "transliteration": "Beul-ro-be-ri jaem mat-bol su is-s eul-kka-yo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "What cookies are still warm, right now?",
+      "korean": "지금 갓 구운 쿠키 뭐 있어요?",
+      "transliteration": "Ji-geum gat gu-un ku-ki mwo is-seo-yo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I’ll take a bagel with cream cheese.",
+      "korean": "크림치즈 들어간 베이글로 하나 주세요.",
+      "transliteration": "Keu-rim-chi-jeu deul-eo-gan be-i-geul-ro ha-na joo-se-yo.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Is this cinnamon roll fresh this morning?",
+      "korean": "이 시나몬 롤 아침에 구운 거예요?",
+      "transliteration": "I si-na-mon rol a-chim-e gu-un geo-ye-yo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Do you have a ginger cookie today?",
+      "korean": "오늘 생강 쿠키도 있나요?",
+      "transliteration": "O-neul saeng-gang ku-ki-do is-na-yo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Start before you feel ready",
+      "korean": "준비가 덜 되어도 먼저 시작해",
+      "transliteration": "JunBI-ga deol deojyeodo meon-jeo SI-jak-hae",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Promise yourself, then do it",
+      "korean": "나에게 약속하고 바로 해",
+      "transliteration": "Na-ege YAK-sok-ha고 ba-ro hae",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "One bold message, no overthinking",
+      "korean": "한 번 과감하게 보내, 생각은 잠깐만 멈춰",
+      "transliteration": "Han beon gA-gam-hae bo-nae, saeng-gak-eun jam-kkan-man meom-chwo",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Use Korean while making tea",
+      "korean": "물 끓이면서 한국어 한마디씩 해",
+      "transliteration": "Mul kkul-li-myeon-seo han-guk-eo han-ma-di-ssik hae",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Turn boredom into practice",
+      "korean": "지루함을 연습으로 바꿔",
+      "transliteration": "Ji-ru-um-eul yeon-seu-bo ro ba-kkwo",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "After work, keep the streak going",
+      "korean": "일 끝나면 그냥 한 세트만 더",
+      "transliteration": "Il kkeut-na-myeon geu-nyang han se-teu-man deo",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "Make it easy enough to win",
+      "korean": "이겨낼 만큼만 쉽게 정해",
+      "transliteration": "I-gyeo-nae-ll man-kkeum-man swi-geop-kei jeong-hae",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T08:56:55.846842"
     }
   ],
-  "last_updated": "2026-12-14T02:42:02.537744"
+  "last_updated": "2026-12-15T08:56:55.846842"
 }
