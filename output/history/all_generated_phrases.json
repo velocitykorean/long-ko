@@ -30825,7 +30825,399 @@
       "transliteration": "I-gyeo-nae-ll man-kkeum-man swi-geop-kei jeong-hae",
       "category": "Motivation",
       "generated_at": "2026-12-15T08:56:55.846842"
+    },
+    {
+      "english": "I wash dishes, real quick.",
+      "korean": "나는 설거지를 얼른 해요.",
+      "transliteration": "naneun seolgyeojireul eoreun haeyo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I decide my outfit, no overthinking.",
+      "korean": "나는 옷차림을 정해요, 너무 고민하지 않고요.",
+      "transliteration": "naneun otscharimeul jeonghaeyo, neomu gominaji anko yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I refill my water bottle today.",
+      "korean": "오늘은 물병을 다시 채워요.",
+      "transliteration": "oneureun mulbyeong-eul dasi chaewo yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I leave a note for myself.",
+      "korean": "나는 스스로에게 메모를 남겨요.",
+      "transliteration": "naneun seuseuro-ege memo-reul namgyeo yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I take out the recycling first.",
+      "korean": "나는 재활용부터 먼저 내놔요.",
+      "transliteration": "naneun jaehwalyongbuteo meonjeo naewo yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I walk the dog after work.",
+      "korean": "나는 퇴근하고 나서 강아지 산책을 해요.",
+      "transliteration": "naneun toegeun-hago naseo ganga-ji sanchaeg-eul haeyo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I eat lunch at my desk sometimes.",
+      "korean": "가끔은 점심을 책상에서 먹어요.",
+      "transliteration": "gakkeumeun jeomsimeul chaegsang-eseo meok-eo yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Wisdom starts with naming the problem",
+      "korean": "지혜는 문제를 정확히 짚는 데서 시작해",
+      "transliteration": "Jihyeoneun munjerul jeokhakhi jjimneundeo sijakhae",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Before advice, ask what you need",
+      "korean": "충고하기 전에, 지금 뭘 원해?",
+      "transliteration": "Chunggo hagie jeone, jigeum mweol wonhae",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Choose the kindest honest action",
+      "korean": "가장 친절한 솔직함으로 행동해",
+      "transliteration": "Gajang chinjeolhan soljikheomuro haengdonghae",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Let mistakes become your teacher, quietly",
+      "korean": "실수는 조용히 널 가르치게 두면 돼",
+      "transliteration": "Silsucheuneun jogyonghi neol garchigesseumyeon dwae",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Truth without tone can still hurt",
+      "korean": "진실도 말투에 따라 상처가 돼",
+      "transliteration": "Jinsildo maltue ttara sangcheoga dwae",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "When you react, count to ten",
+      "korean": "반응하기 전에, 딱 열 번만 세어봐",
+      "transliteration": "Baneunghagi jeone, ttak yeol beonman seeobwa",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Ask for details, not more opinions",
+      "korean": "의견보다 디테일을 먼저 물어봐",
+      "transliteration": "Uigyeonboda ditei leul meonjeo mureobwa",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Thanks for cheering me on.",
+      "korean": "응원해 줘서 고마워.",
+      "transliteration": "EUNGwon-hae JWO-Seo GOmawo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "You get me, no explanation.",
+      "korean": "설명 없어도 넌 날 알아.",
+      "transliteration": "SeOLMyEong eOPseo-do NEON nal ARA.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I feel lighter after our calls.",
+      "korean": "우리 통화하고 나면 더 가벼워져.",
+      "transliteration": "U-ri TONGHWA-go na-myeon deo GAEBYEOWEO-jeo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Let’s be friends, fully.",
+      "korean": "우정 말고 친구로 그냥 함께하자.",
+      "transliteration": "U-jeong mal-go CHIN-gu-ro geuNyang hamkke-hae-ja.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Even busy days, I still think.",
+      "korean": "바빠도 너 생각이 먼저야.",
+      "transliteration": "BAP-pa-do NEO-saeng-gak-i MEON-jeo-ya.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I love how we stay in sync.",
+      "korean": "우리는 참 잘 맞아, 진짜.",
+      "transliteration": "U-ri-neun CHAM jal ma-ja, JIN-jja.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "You text first, that means a lot.",
+      "korean": "네가 먼저 연락해 주면 정말 고마워.",
+      "transliteration": "Nae-ga MEON-jeo YEON-lak-hae ju-myeon jeong-mal GOmawo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Do it scared, then breathe",
+      "korean": "두려워도 해보고, 숨을 쉬어",
+      "transliteration": "tu-ryeo-wo-do hae-bo-go, sum-eul swi-wo",
+      "category": "Success",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Results follow the reps you do",
+      "korean": "결과는 당신이 한 반복에서 와",
+      "transliteration": "gyeol-gwa-neun dang-shin-i han ban-bok-e-seo wa",
+      "category": "Success",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Keep your word, no drama",
+      "korean": "말한 대로, 과하게 하지 말고 지켜",
+      "transliteration": "mal-han dae-ro, gwa-ha-ge ha-ji mal-go ji-kyeo",
+      "category": "Success",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Protect your focus like a friend",
+      "korean": "집중을 친구처럼 지켜",
+      "transliteration": "jip-jung-eul chin-gu-cheo-reom ji-kyeo",
+      "category": "Success",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "One more try, that’s momentum",
+      "korean": "한 번만 더, 그게 흐름이 돼",
+      "transliteration": "han beon-man deo, geu-ge heu-reum-i dwae",
+      "category": "Success",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Turn effort into a habit",
+      "korean": "노력을 습관으로 만들어",
+      "transliteration": "no-ryeok-eul seup-gwan-eu-ro man-deo",
+      "category": "Success",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Say it out loud, then start",
+      "korean": "크게 말하고, 바로 시작해",
+      "transliteration": "keu-ge mal-ha-go, ba-ro si-jak-hae",
+      "category": "Success",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Where are you, exactly, from here?",
+      "korean": "지금 여기에서 어디쯤이세요?",
+      "transliteration": "JIGEUM YEO-gi-seo EODDUK-KKKEUM-i-se-yo",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Is it behind this building?",
+      "korean": "이 건물 뒤쪽에 있어요?",
+      "transliteration": "I GEONMUL DWI-jjog-e I-sseo-yo",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Does it take stairs to get there?",
+      "korean": "여기까지 계단이 많아요?",
+      "transliteration": "YEO-gi-kka-ji GYEDAN-i MA-Nayo",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "How do I get to the river?",
+      "korean": "강 근처로 어떻게 가요?",
+      "transliteration": "GANG GEUNCH-eo-ro EOTTEOKKE GA-yo",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Can you help me with directions?",
+      "korean": "길 찾는 거 도와주실 수 있어요?",
+      "transliteration": "GIL CHAT-NEUN GEO DO-wa-ju-shil Su I-sseo-yo",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Is there an underpass nearby?",
+      "korean": "근처에 지하도 있어요?",
+      "transliteration": "GEUN-cho-e Ji-ha-do I-sseo-yo",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "What’s the quickest way from here?",
+      "korean": "여기서 제일 빨리 가려면 어디로 가요?",
+      "transliteration": "YEO-gi-seo JE-IL PPAL-li GA-ryeo-myeon EODI-ro GA-yo",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I help clean the entryway daily.",
+      "korean": "나는 현관을 매일 같이 치워.",
+      "transliteration": "NA-neun hyeo-gwan-eul MAE-il gachi chi-weo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "We keep matching hangers for guests.",
+      "korean": "우리는 손님 오면 걸이도 같이 맞춰둬.",
+      "transliteration": "U-ri-neun SON-nim o-myeon geol-i-do gachi mat-chwo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Mom speaks softly when Dad works late.",
+      "korean": "아빠가 늦게 일할 땐 엄마 목소리도 낮아.",
+      "transliteration": "AP-pa-ga NEU-ge il-hal ttaen EOM-ma mok-so-ri-do NA-a-ja.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I lock the front gate after dark.",
+      "korean": "해 지면 대문 잠가야 해.",
+      "transliteration": "hae ji-myeon dae-mun jam-ga-ya hae.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "My brother stocks tea and snacks.",
+      "korean": "내 동생은 차랑 간식도 채워둬.",
+      "transliteration": "nae dong-saeng-eun cha-rang gan-sik-to CHAE-wo-du-eo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "We take off shoes, then wash hands.",
+      "korean": "신고 들어오면 바로 손 씻어.",
+      "transliteration": "sin-go deu-reo-o-myeon ba-ro son ssi-wo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Dad fixes Wi-Fi before he checks mail.",
+      "korean": "아빠는 메일 확인하기 전에 와이파이를 먼저 잡아.",
+      "transliteration": "AP-pa-neun mei-il hwa-in-ha-gi jeo-n-e wa-i-pa-i-reul meon-jeo jab-a.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "This is Mina, calling again.",
+      "korean": "저는 미나예요, 다시 전화드려요.",
+      "transliteration": "Jeoneun MINA-ye-yo, dashi jeonhwadeuryeo-yo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Are you free to talk later?",
+      "korean": "나중에 통화 가능하세요?",
+      "transliteration": "NAjung-e tonghwa ganeung-haseyo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I need to reach you urgently.",
+      "korean": "급한 일이 있어서 연락드려요.",
+      "transliteration": "Ggeupan il-i isseo yeon-lak deuryeo-yo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Can I leave a voicemail, please?",
+      "korean": "부재중이면, 메시지 남겨도 될까요?",
+      "transliteration": "Bu-jae-jung-i-myeon, mesiji namgyeo-do doelkkayo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Did you see my missed call?",
+      "korean": "방금 부재중 전화 보셨어요?",
+      "transliteration": "Banggeum bu-jae-jung jeonhwa bo-syeo-sseo-yo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I just texted, please check.",
+      "korean": "방금 문자 보냈으니 확인해 주세요.",
+      "transliteration": "Banggeum munja bo-nae-sseu-ni hwag-inhae juseyo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "Call me when you get home.",
+      "korean": "집에 가면 전화 주세요.",
+      "transliteration": "Jib-e gamyeon jeonhwa juseyo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I play rhythm games on weekends",
+      "korean": "주말에는 리듬 게임을 해요.",
+      "transliteration": "Jumareun RIDUM GEIM-eul haeyo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I study origami for fun",
+      "korean": "재미로 종이접기를 배워요.",
+      "transliteration": "Jaemi-ro jondijeopgireul bae-wo-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I do crossword puzzles with tea",
+      "korean": "차 마시면서 크로스워드 풀어요.",
+      "transliteration": "Cha masimyeonseo KUROSEUwo-deu pull-eo-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I visit parks and people-watch",
+      "korean": "공원에 가서 사람 구경해요.",
+      "transliteration": "Gong-won-e ga-seo saram gu-gyonghaeyo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I try stand-up clips at home",
+      "korean": "집에서 스탠드업 클립을 봐요.",
+      "transliteration": "Jib-eseo SEUTENDEU-aP keullib-eul bwa-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I practice shadowboxing for stress",
+      "korean": "스트레스 풀려고 쉐도우 복싱해요.",
+      "transliteration": "Seuteu-re-seu pul-lyeogo SHEDOU BOKSING-haeyo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "I fold laundry like a zen routine",
+      "korean": "빨래 개는 걸 명상처럼 해요, 천천히요.",
+      "transliteration": "Ppal-rae gae-neun geol myeongsangcheoreom haeyo, choncheon-hi-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-16T05:14:36.739567"
     }
   ],
-  "last_updated": "2026-12-15T08:56:55.846842"
+  "last_updated": "2026-12-16T05:14:36.739567"
 }
