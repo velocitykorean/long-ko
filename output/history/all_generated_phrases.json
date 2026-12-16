@@ -31217,7 +31217,399 @@
       "transliteration": "Ppal-rae gae-neun geol myeongsangcheoreom haeyo, choncheon-hi-yo.",
       "category": "Hobbies & Free Time",
       "generated_at": "2026-12-16T05:14:36.739567"
+    },
+    {
+      "english": "To love, cheers, and new memories!",
+      "korean": "사랑과 새로운 추억을 위하여 건배!",
+      "transliteration": "sarang-gwa sae-ro-un chuk-eok-eul wi-hae-seo geon-bae!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "You planned this perfectly, seriously.",
+      "korean": "이거 정말 완벽하게 준비했네, 진짜.",
+      "transliteration": "igeo jeong-mal wan-byeok-ha-ge joon-bi-hae-ne, jin-jja.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I brought sparkling water, let’s go!",
+      "korean": "탄산수 가져왔어, 가자!",
+      "transliteration": "tan-san-su ga-jeo-wass-eo, ga-ja!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Tonight we celebrate your comeback, wow.",
+      "korean": "오늘은 네 컴백을 축하하자, 와!",
+      "transliteration": "o-neul-eun ne keom-baeg-eul chuk-ha-ha-ja, wa!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "This party has such good vibes.",
+      "korean": "이 파티 분위기 정말 좋아,",
+      "transliteration": "i pa-ti bun-wi-gi jeong-mal jo-a,",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Where’s the cake, I’m ready!",
+      "korean": "케이크 어디 있어, 나 준비됐어!",
+      "transliteration": "keik-eu o-di isseo, na joon-bi-doe-ss-eo!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Clap once for the happy couple!",
+      "korean": "행복한 두 분을 위해 한 번 박수 쳐요!",
+      "transliteration": "haeng-bok-han du bun-eul wi-hae han beon bak-su chweo-yo!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Inhale slow, exhale steady.",
+      "korean": "숨을 들이쉬고, 내쉬는 걸 고르게 해요.",
+      "transliteration": "sum-eul deur-i swil-go, nae swil-neun geol go-ru-ge haeyo.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Don’t rush, keep a rhythm.",
+      "korean": "서두르지 말고 리듬만 지켜요.",
+      "transliteration": "seo du-ri-ji mal-go ri-deum-man ji-keo-yo.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Give your eyes a break.",
+      "korean": "눈도 잠깐 쉬게 해요.",
+      "transliteration": "nun-do jam- kkan swi-ge hae-yo.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Stand tall, unclench your jaw.",
+      "korean": "똑바로 서고, 턱 힘을 빼요.",
+      "transliteration": "ttok- ba-ro seo-go, teok him-eul bbya-yo.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Plan one thing, flex if needed.",
+      "korean": "한 가지는 정하되, 필요하면 유연하게 바꿔요.",
+      "transliteration": "han ga-ji-neun jeong-hae-do, pi-yo-hae-myeon yu-yeon-ha-ge bakkwo-yo.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Balance giving and receiving.",
+      "korean": "주는 마음도, 받는 마음도 같이 챙겨요.",
+      "transliteration": "ju-neun ma-eum-do, bat-neun ma-eum-do ka-chi chaeng-kyeo-yo.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Keep your desk space light.",
+      "korean": "책상 위를 가볍게 정리해요.",
+      "transliteration": "chaek-sang wi-reul ga-byeop-ge jeong-ni-hae-yo.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I’ll pay by card, please.",
+      "korean": "카드로 결제할게요.",
+      "transliteration": "Ka-deu-ro gyeol-je-ha-ge-yo.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "What’s the chef’s recommendation?",
+      "korean": "셰프 추천 메뉴가 뭐예요?",
+      "transliteration": "She-peu chu-cheon me-nyu-ga mwo-ye-yo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Is the sauce on the side?",
+      "korean": "소스는 옆에 따로 주나요?",
+      "transliteration": "So-seu-neun yeop-e tta-ro ju-na-yo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Can I get it half portion?",
+      "korean": "반 공기만 주세요.",
+      "transliteration": "Ban gong-ki-man ju-se-yo.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Do you have gluten in the sauce?",
+      "korean": "소스에도 밀 성분 들어가요?",
+      "transliteration": "So-seu-e-do mil seong-bun deul-ea-yo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I’d like it without cheese.",
+      "korean": "치즈는 빼 주세요.",
+      "transliteration": "Chi-jeu-neun ppae ju-se-yo.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Can I get extra kimchi?",
+      "korean": "김치 더 주세요.",
+      "transliteration": "Kim-chi deo ju-se-yo.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Is there a late-night bus tonight?",
+      "korean": "오늘 밤 늦게도 버스가 있나요?",
+      "transliteration": "oneul bam nujegeodo beoseuga innayo",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Where can I get a schedule?",
+      "korean": "버스 시간표 어디서 볼 수 있어요?",
+      "transliteration": "beoseu siganpyo eodi seo bol su isseoyo",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Does this route accept cash?",
+      "korean": "이 노선은 현금으로도 탈 수 있어요?",
+      "transliteration": "i noseon eun hyeongeum eurodo tal su isseoyo",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Do I need to board through the front?",
+      "korean": "탈 때 앞문으로 타야 해요?",
+      "transliteration": "tal ttae apmun euro taya haeyo",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Can I stand near the doors?",
+      "korean": "문 근처에 서도 괜찮아요?",
+      "transliteration": "mun geuncheo e seo do gwaenchanayo",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "What’s the last stop for this bus?",
+      "korean": "이 버스 막차는 어디예요?",
+      "transliteration": "i beoseu makcha neun eodiyeyo",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Is the subway running right now?",
+      "korean": "지금 지하철 운행하나요?",
+      "transliteration": "geum jihacheol unhaenghanayo",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Where can I cash a money order?",
+      "korean": "어음환전이나 머니오더는 어디에서 현금화할 수 있나요?",
+      "transliteration": "eoeum hwanjeonina meoniodeoneun eodi-eseo hyeongeum hwa-hal su isseoyo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I want to check my direct deposits.",
+      "korean": "제 자동이체 입금 내역도 확인할 수 있나요?",
+      "transliteration": "je jadong iche ipgeum naek-kyeokdo hwaginhal su isseoyo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Can I set up auto transfer?",
+      "korean": "자동이체로 돈을 보내도록 설정할 수 있나요?",
+      "transliteration": "jadong icheuro don-eul bonaedulrok seoljeong-hal su isseoyo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "How do I add money to my card?",
+      "korean": "이 카드에 돈을 충전하려면 어떻게 해요?",
+      "transliteration": "i kadeu-e don-eul chungjeonhyeo-ryeomyeon eotteoke hae-yo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "My card keeps asking for verification.",
+      "korean": "카드 결제할 때 본인확인을 계속 요구해요.",
+      "transliteration": "kadeu gyeolje-hal ttae bonin hwak-in-eul gyesok yogu-haeyo.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I need to freeze my account, please.",
+      "korean": "계좌를 일시정지하려면 어떻게 해야 하나요?",
+      "transliteration": "gwa-jwareul ilsi jeongji hyeo-ryeomyeon eotteoke haeya hanayo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Do you support contactless payments here?",
+      "korean": "여기서는 비접촉 결제도 돼요?",
+      "transliteration": "yeogiseoneun bihae-chok gyeolje-do dwaeyo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Meet me halfway, no rushing.",
+      "korean": "우리 반띵으로 만나자, 너무 서두르지 말고.",
+      "transliteration": "U-ri ban-tting-euro man-na-ja, NEO-MU SEO-DU-RU-JI MAL-GO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I want your opinion on this.",
+      "korean": "이거 너한테 물어보고 싶어, 어떻게 생각해?",
+      "transliteration": "I-geo NEO-haN-te mul-eo-bgo si-peo, EOT-TEO-KAE SANG-GA-ye?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Slow dance with me for one song.",
+      "korean": "나랑 한 곡만 천천히 춤출래?",
+      "transliteration": "Na-rang han gok-man CHEON-CHEON-hi CHUM-chul-lae?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Your laugh makes me feel lucky.",
+      "korean": "너 웃는 거 보면, 내가 되게 운 좋은 느낌이야.",
+      "transliteration": "Neo ut-neun geo bo-myeon, Na-ga DWE-GE UN JOH-EUN NEUK-KKIM-i-ya.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Let s split dessert this time.",
+      "korean": "이번엔 디저트 같이 나눠 먹자.",
+      "transliteration": "I-beon-en di-jeo-teu GA-chi NA-NWEO MEOK-ja.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I m into you, for real.",
+      "korean": "나 너한테 진짜 마음 있어.",
+      "transliteration": "Na NEO-haN-te JIN-JJA MA-um is-seo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I saved you the best seat.",
+      "korean": "여기, 너 자리로 비워뒀어.",
+      "transliteration": "Yeo-gi, Neo ja-ri-ro BI-Wo DWASS-eo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Can we set a goal and deadline?",
+      "korean": "목표와 마감일을 같이 정할까요?",
+      "transliteration": "MOKPYo-wa MAGAM-ILL-eul GACHI jeong-halkkayo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Let’s decide tonight what’s essential.",
+      "korean": "오늘 밤에 꼭 필요한 것부터 정하자.",
+      "transliteration": "ONEUL BAM-e DEMMOK PIHSS-eun GEOT-bu-teo jeong-ha-ja.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I want clear roles for each task.",
+      "korean": "각 작업마다 역할을 분명히 하자.",
+      "transliteration": "GAK JAKK-up-mada YEOKHAL-eul BUNMyeong-hi ha-ja.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "What risks should we watch for?",
+      "korean": "우리가 특히 조심할 위험은 뭘까요?",
+      "transliteration": "uRIGA TEUKHI josim-hal WIHEOM-eun mwol-kkayo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Let’s build in time for breaks.",
+      "korean": "쉬는 시간도 일정에 넣어둘까요?",
+      "transliteration": "SHI-neun SIgan-do ILjeong-e NEo-eDUL-kkayo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Should we schedule a short check-in?",
+      "korean": "중간에 짧게 점검하는 시간 잡을까요?",
+      "transliteration": "JUNGgan-e JAK-kke jeomgeom-haneun SIgan jab-eul-kkayo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I’ll draft the plan, you tweak.",
+      "korean": "일단 제가 초안을 잡아올게요, 당신이 손보면 돼요.",
+      "transliteration": "ILdan JAEga CHO-an-eul JAba-Ol-ke-yo, dang-sini SON-bo-myeon dwae-yo.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I release the need to control.",
+      "korean": "난 통제하고 싶은 마음을 내려놓아.",
+      "transliteration": "nan tongje-hago sipeun maeumeul naeryeon-oha",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "My thoughts can be loud, I won’t.",
+      "korean": "생각이 시끄러워도 나는 흔들리지 않아.",
+      "transliteration": "saenggak-i ssiikkeureowo-do nan heundeuliji ana",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I choose softness, even with fear.",
+      "korean": "두려움이 있어도 부드럽게 선택해.",
+      "transliteration": "dureoum-i isseo-do budeureopge seontaekhae",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "Right now, I’m on my side.",
+      "korean": "지금은 내가 나를 편들어.",
+      "transliteration": "jigeum-eun naega nareul pyeon-deul-eo",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I slow down to feel myself.",
+      "korean": "나를 느끼려고 천천히 속도를 낮춰.",
+      "transliteration": "nareul neukkigo jcheoncheonhi sogdo-reul najchwo",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "No rush, inner peace is forming.",
+      "korean": "서두르지 않아, 내면의 평화가 자라나고 있어.",
+      "transliteration": "seoduruji anha, naemyeon-ui pyeonghwa-ga jara-nago isseo",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I let my jaw rest again, now.",
+      "korean": "지금 턱 힘을 풀어, 다시 편안히.",
+      "transliteration": "jigeum teok him-eul pul-eo, dasi pyeonanhi",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T20:27:32.076008"
     }
   ],
-  "last_updated": "2026-12-16T05:14:36.739567"
+  "last_updated": "2026-12-16T20:27:32.076008"
 }
