@@ -31609,7 +31609,399 @@
       "transliteration": "jigeum teok him-eul pul-eo, dasi pyeonanhi",
       "category": "Inner Peace",
       "generated_at": "2026-12-16T20:27:32.076008"
+    },
+    {
+      "english": "I need medicine for nausea.",
+      "korean": "메스꺼움 약이 필요해요.",
+      "transliteration": "Mेस syo-geum yak-i pilyo-hae-yo.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Is this over-the-counter?",
+      "korean": "이거 처방전 없이 살 수 있어요?",
+      "transliteration": "I-geo ch eo-bang-jon eops-i sal su iss-eo-yo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "My prescription is wrong, help.",
+      "korean": "처방전 내용이 잘못된 것 같아요, 도와주세요.",
+      "transliteration": "Cho-bang-jon nae-yong-i jal-mot-doen geot gat-a-yo, do-wa-ju-se-yo.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I need to ask about side effects.",
+      "korean": "부작용이 뭐가 있나요?",
+      "transliteration": "Bu-jak-yong-i mwo-ga it-na-yo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Can you give me a dosage card?",
+      "korean": "복용 방법 적힌 종이 주세요.",
+      "transliteration": "Bo-gyong bang-bop jak-hin jong-i ju-se-yo.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "How long will this treatment take?",
+      "korean": "치료는 보통 얼마나 걸려요?",
+      "transliteration": "Chi-ryo-neun bo-tong eol-ma-na geol-lyeo-yo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I feel short of breath now.",
+      "korean": "지금 숨이 차요, 바로 봐주세요.",
+      "transliteration": "Ji-geum sum-i cha-yo, ba-ro bwa-ju-se-yo.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "What’s your goal for this call?",
+      "korean": "이번 통화에서 목표가 뭐야?",
+      "transliteration": "ibeon tonghwaseo mokpyoga mwoya?",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Why does this step help?",
+      "korean": "이 단계가 왜 도움이 돼?",
+      "transliteration": "i dandega wae doumi dwae?",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Let’s set the purpose clearly.",
+      "korean": "목적을 먼저 분명히 정하자.",
+      "transliteration": "mokjeogeul meonjeo bunmyeonghi jeonghaja.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I want this for practical use.",
+      "korean": "이건 실제로 써먹으려고 해.",
+      "transliteration": "igeon siljero sseomeogeoryeogo hae.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "What result are you aiming at?",
+      "korean": "어떤 결과를 바라보고 있어?",
+      "transliteration": "eotteon gyeolgwareul barabogo isseo?",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "What are you trying to achieve today?",
+      "korean": "오늘 꼭 이루고 싶은 게 뭐야?",
+      "transliteration": "oneul kkok iruugo s ippeun ge mwoya?",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I’m doing this to solve something.",
+      "korean": "난 이걸로 문제를 해결하려고 해.",
+      "transliteration": "nan igeollo munjereul haegyeolharyeogo hae.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I’m down, let’s do it",
+      "korean": "나 좋아, 하자",
+      "transliteration": "na JOHA, haja",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "That’s crazy, for real?",
+      "korean": "미쳤다, 진짜야?",
+      "transliteration": "michyeossda, JINJJAya?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "You got me with that",
+      "korean": "그거에 나 완전 넘어갔어",
+      "transliteration": "geugeot-e na WANNJEON neomeogasseo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "No cap, I mean it",
+      "korean": "진짜야, 거짓말 아냐",
+      "transliteration": "JINJJAya, geojitmal anya",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Say it again, slower",
+      "korean": "좀만 다시 말해줘, 천천히",
+      "transliteration": "jomman dasi malhaejwo, cheoncheonhi",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I can’t, I’m swamped",
+      "korean": "못 해, 나 일 바빠",
+      "transliteration": "mot hae, na il bapp-a",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "That’s my bad, sorry",
+      "korean": "내가 미안, 내가 잘못했어",
+      "transliteration": "naega MI-AN, naega jalmoshaesseo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "How do I book a court?",
+      "korean": "코트 예약은 어떻게 해요?",
+      "transliteration": "KO-te YEYaGeun Eotteoke Hae-yo?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Is today a group class schedule?",
+      "korean": "오늘 그룹 수업 있나요?",
+      "transliteration": "ONul GEuRup Soo-eop Inn-ayo?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Do you have a boxing bag?",
+      "korean": "복싱 샌드백 있어요?",
+      "transliteration": "Bok-sing SAN-deu-baek Eo-sseo-yo?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Where can I try climbing shoes?",
+      "korean": "암벽화는 어디서 신어봐요?",
+      "transliteration": "AM-byuk-hwa-neun Eo-di-seo Shin-eo-bwa-yo?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Can I get a spotter, please?",
+      "korean": "스팟터 구해주실 수 있어요?",
+      "transliteration": "SEUP-teo Gu- hae-ju-shil Su I-sseo-yo?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I need help with my workout plan.",
+      "korean": "운동 계획 잡는 거 도와주세요.",
+      "transliteration": "UN-dong Gye-hoek Jab-neun Geo Do-wa-ju-se-yo.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Do you offer sports massage for recovery?",
+      "korean": "운동 후 회복 스포츠 마사지 해요?",
+      "transliteration": "UN-dong Hu Hoe-bok SEU-po-teu MAs-si-jee Hae-yo?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I feel shaky right now",
+      "korean": "지금 좀 떨려요.",
+      "transliteration": "JIGEUM JOM TTEOLYEOWOYO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I can feel my confidence rising",
+      "korean": "자꾸 자신감이 올라와요.",
+      "transliteration": "JAKKU JASIN GAM-I OLLA-WAYO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I’m angry, but I won’t snap",
+      "korean": "화는 나는데, 바로 폭발하진 않을게요.",
+      "transliteration": "HWA-NEUN-DE, BALO POG-BALHAJIN ANHEULGEYO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "That made me feel strangely calm",
+      "korean": "그 말이 이상하게도 마음이 편해졌어요.",
+      "transliteration": "GEU MAR- I ISANGHAGE-DO MA-UM-I PYEONHAEJYEOSSEOYO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I feel cautious about what you meant",
+      "korean": "말뜻이 뭔지 조심스럽게 생각하게 돼요.",
+      "transliteration": "MAL TTEUS-I MWON-JI JO-SIM SEURO PKE SAENGGAKHAGE DOEYO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I’m relieved, but also kind of sad",
+      "korean": "끝난 건 좋긴 한데, 마음이 조금 쓸쓸해요.",
+      "transliteration": "KKEUTNAN GEON JOH-GIN HANDE, MA-UM-I JOKEUM SSEULSSWEOL-AEYO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "I’m embarrassed, honestly",
+      "korean": "솔직히 좀 민망해요.",
+      "transliteration": "SOLJIKHI JOM MIN-MANGHAEYO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Choose one habit, repeat for weeks",
+      "korean": "하나의 습관을 골라서, 몇 주 반복해요.",
+      "transliteration": "Hana-eui seupgwan-eul golraseo, myeot ju banbokhaeyo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Make friction work for you",
+      "korean": "불편함을 내 편으로 바꿔요.",
+      "transliteration": "Bulpeonham-eul nae pyeon-euro bakkwoyo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Do the boring part first, quietly",
+      "korean": "지루한 부분부터, 조용히 해요.",
+      "transliteration": "Jiruhan bungbu-buteo, jozonghi haeyo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Turn excuses into one next action",
+      "korean": "핑계를 붙잡아, 다음 행동 하나로 바꿔요.",
+      "transliteration": "Pinggyaereul butjap-a, daeum haengdong hana-ro bakkwoyo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Protect your energy, not just time",
+      "korean": "시간보다 에너지를 지켜야 해요.",
+      "transliteration": "Sigangboda eneojileul jikyeoya haeyo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Ask, what do I need today",
+      "korean": "오늘 나는 뭘 필요로 해요?",
+      "transliteration": "Oneul naneun mwol pillyoro haeyo?",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Stop scrolling, start learning instead",
+      "korean": "스크롤은 멈추고, 대신 배워요.",
+      "transliteration": "Seukeurol-eun meomchugo, daesin baewoyo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "What floors are the non smoking rooms?",
+      "korean": "금연실은 몇 층에 있어요?",
+      "transliteration": "geumyeonsil-eun myeot cheung-e isseoyo?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Do you have accessible rooms for me?",
+      "korean": "휠체어 이용 가능한 객실이 있나요?",
+      "transliteration": "hwichyeo yongyong ganenghan gaeksil-i innayo?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Is there a 24 hour front desk?",
+      "korean": "프런트 데스크가 24시간 운영하나요?",
+      "transliteration": "peuron-teu deseukeu-ga i-sipsa sijgan unyeonghanayo?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Can I use the business center?",
+      "korean": "비즈니스 센터를 이용할 수 있어요?",
+      "transliteration": "bijeuneseu senteoreul yongyong hal su isseoyo?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Do you have parking for bicycles?",
+      "korean": "자전거 주차할 곳이 있나요?",
+      "transliteration": "jajeongeo ju chahal gos-i innayo?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Is there a meeting room we can book?",
+      "korean": "회의실 예약할 수 있어요?",
+      "transliteration": "hoeuisil yeyak hal su isseoyo?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Can you help with a room move?",
+      "korean": "객실을 다른 걸로 옮겨줄 수 있어요?",
+      "transliteration": "gaeksileul dareun geollo omgyeojul su isseoyo?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Drink water, feel your body smile",
+      "korean": "물 한 컵 마시고 몸을 살려요, 웃는 기분",
+      "transliteration": "mul han keop masigo modeul salryeoyo, utnun gibun",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Slow down, you’re already enough",
+      "korean": "천천히 가도 돼요, 당신은 이미 충분해요",
+      "transliteration": "cheoncheonhi gado dwaeyo, dangsin-eun imi chunghaeyo",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Open the curtains, let light in",
+      "korean": "커튼을 열어봐요, 햇빛을 들여요",
+      "transliteration": "keoteun-eul yeol-eobwa-yo, haetbit-eul deulyeoyo",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Text, ask how they really are",
+      "korean": "한 번 물어봐요, 요즘 정말 어때요",
+      "transliteration": "han beon mureobwa-yo, yojeum jeongmal eottaeyo",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Eat one bite mindfully, then breathe",
+      "korean": "한 입만 천천히 먹어봐요, 그리고 숨을 쉬어요",
+      "transliteration": "han ipman cheoncheonhi meogeobwa-yo, geurigo sumeul swieoyo",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Clean one tiny spot, feel lighter",
+      "korean": "작은 한 곳만 정리해요, 마음도 가벼워져요",
+      "transliteration": "jageun han gosman jeongrihaeyo, maeumdo gabyeowojeo-yo",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T17:22:08.300973"
+    },
+    {
+      "english": "Put on music, move your feet",
+      "korean": "음악 켜고, 발을 한 번 움직여요",
+      "transliteration": "eumak kyeogo, bal-eul han beon umjigyeoyo",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T17:22:08.300973"
     }
   ],
-  "last_updated": "2026-12-16T20:27:32.076008"
+  "last_updated": "2026-12-17T17:22:08.300973"
 }
