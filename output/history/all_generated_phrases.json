@@ -32393,7 +32393,399 @@
       "transliteration": "MU SEO WO-DO CHA BUN HI HAE YO,",
       "category": "Perseverance",
       "generated_at": "2026-12-18T16:56:34.551790"
+    },
+    {
+      "english": "I think I swallowed a battery",
+      "korean": "배터리를 삼킨 것 같아요",
+      "transliteration": "BaeTeoRi-reul SamKin Geot GAT-ayo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "My eye hurts after a scratch",
+      "korean": "상처 난 뒤에 눈이 너무 아파요",
+      "transliteration": "SangCheo Nan DWI-e Nun-i NEO-MU A-Pa-yo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I have severe back pain, help",
+      "korean": "허리 통증이 너무 심해요, 도와주세요",
+      "transliteration": "HeoRi TongJeung-i NEO-MU Sim-heo-yo, DoWaJuSe-yo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "My arm hurts after a cut",
+      "korean": "베인 뒤 팔이 계속 아파요",
+      "transliteration": "BeiN DWI Pal-i GyeSok A-Pa-yo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I’m choking on water, help",
+      "korean": "물 마시다 막혀서 숨이 안 쉬어요, 도와주세요",
+      "transliteration": "Mul MaShiDa MakHyeoSeo Sum-i An SWi-eo-yo, DoWaJuSe-yo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "My tongue is swelling, quick help",
+      "korean": "혀가 붓는 것 같아요, 빨리 도와주세요",
+      "transliteration": "HyeoGa But-neun Geot GaTa-yo, PPAL-li DoWaJuSe-yo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I got bit by a bee, feeling sick",
+      "korean": "벌에 쏘였는데 몸이 이상해요",
+      "transliteration": "Beol-e Ssoi-yeot-neun-de Mom-i Yi-Sang-hae-yo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Screenshot one idea and act today",
+      "korean": "한 가지 아이디어를 저장하고 오늘 바로 해봐요",
+      "transliteration": "Han gaji aideia-reul jeo-jang-hago ONEUL baro haebwa-yo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Watch people, borrow their confidence",
+      "korean": "사람들 보면서 그 용기를 조금 훔쳐요",
+      "transliteration": "Saram-deul bomyeonseo geu yong-gi-reul jogeum hyumeo-yo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Say thanks to someone right now",
+      "korean": "지금 누군가에게 고맙다고 말해요",
+      "transliteration": "Jigeum nugu-ga-ege gomap-da-go malhae-yo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Make tea, breathe slowly, reset",
+      "korean": "차 한 잔 끓이고 천천히 숨 쉬어, 마음이 정돈돼요",
+      "transliteration": "Cha han jan kkirigo CHEON-cheonhi sum swi-weo, maeum-i jeong-don-dweo-yo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Try a new route, feel sparked",
+      "korean": "길을 조금 다르게 가보면 영감이 먼저 와요",
+      "transliteration": "Gil-eul jogeum dae-reu-ge kka-bo-myeon yeong-gam-i meon-jeo wa-yo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Rewatch your own old notes",
+      "korean": "예전에 적어둔 메모를 다시 읽어봐요",
+      "transliteration": "Ye-jeon-e jeok-eo-dun memo-reul da-si il-eo-bwa-yo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Start with a tiny draft, now",
+      "korean": "지금은 완벽 말고, 작은 초안부터 시작해요",
+      "transliteration": "Jigeum-eun wanbyeok mal-go, jageun cho-an-buteo si-jak-hae-yo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I let go of what I can’t fix",
+      "korean": "나는 고칠 수 없는 건 놓아둬요",
+      "transliteration": "Naneun gochil su eomneun geon noha dwaeyo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Today, I choose steady effort",
+      "korean": "오늘은 꾸준히 해내는 쪽을 선택해요",
+      "transliteration": "Oneul-eun kkujunhi haenaeneun jjogeul seontaekhaeyo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "My breathing says, we are safe",
+      "korean": "숨을 쉬면, 괜찮다고 말해요",
+      "transliteration": "Sum-eul swimyeon, gwaenchanh다고 malhaeyo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I speak truth, not harshness",
+      "korean": "나는 진실은 말하되, 심하게 하진 않아요",
+      "transliteration": "Naneun jinsireun malha do, simhage haji anayo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I rest without guilt today",
+      "korean": "나는 오늘 쉬어도 죄책감을 안 느껴요",
+      "transliteration": "Naneun oneul swieodo jwaechaegam-eul an nukkyeoyo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I turn worry into one next step",
+      "korean": "걱정은 접어두고 다음 한 걸음만 해요",
+      "transliteration": "Gokjeongeun jeop-eodugo daeum han georeumman haeyo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I notice my wins, even quietly",
+      "korean": "나는 조용히라도 내 성취를 알아차려요",
+      "transliteration": "Naneun jowonghiraedo nae seongchwireul arajchyeo-yo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Yes, I see your point clearly.",
+      "korean": "네, 말씀에 공감돼요.",
+      "transliteration": "ne, malsseume gonggam dwaeyo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I’m with you on that idea.",
+      "korean": "그 생각에는 동의해요.",
+      "transliteration": "geu saenggage neun donguihaeyo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I’m not sure I agree yet.",
+      "korean": "아직은 동의하기 어렵네요.",
+      "transliteration": "ajigeun donguihagi eoryeobneyo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "That works for me, no problem.",
+      "korean": "그건 좋아요, 전 괜찮아요.",
+      "transliteration": "geugeon joayo, jeon gwaenchanhayo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I’m not convinced, it feels shaky.",
+      "korean": "확신이 안 들어요, 좀 불안해요.",
+      "transliteration": "hwaksini an deul-eoyo, jom bulanhayo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Okay, I’ll go along with that.",
+      "korean": "좋아요, 그쪽으로 따라갈게요.",
+      "transliteration": "joayo, geujjuro ttaragalgeyo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I disagree, but I respect it.",
+      "korean": "전 반대지만, 존중해요.",
+      "transliteration": "jeon banda jiman, jonjunghaeyo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I’ll take up space with kindness.",
+      "korean": "친절하게 내 몫의 자리를 차지할게.",
+      "transliteration": "Chinjeolhage nae mok-ui jarireul chaji halge.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "My pace is still right.",
+      "korean": "내 속도도 충분히 맞아.",
+      "transliteration": "Nae sogdo-do chungsunhi maja.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I speak like I mean it.",
+      "korean": "내 말에 진심을 담아 말할게.",
+      "transliteration": "Nae mal-e jinsimeul dama-a mal halge.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I’m allowed to say, I don’t know.",
+      "korean": "모른다고 말해도 괜찮아.",
+      "transliteration": "Molleunda-go malhaedo gwaenchanha.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I’ll keep my promise to myself.",
+      "korean": "나랑 한 약속은 내가 지켜.",
+      "transliteration": "Narang han yaksogeun naega jikyeo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I’ve got facts on my side.",
+      "korean": "내 편에는 내가 아는 사실이 있어.",
+      "transliteration": "Nae pyeon-e-nun naega anneun sasil-i isseo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I can be nervous and still try.",
+      "korean": "떨려도 일단 해보면 돼.",
+      "transliteration": "Ttellyeodo ildan haebomyeon dwae.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Change it mid-sentence, keep going",
+      "korean": "한가운데서 바꿔도, 계속 밀어붙여요",
+      "transliteration": "HANGADEsO baKKWOdo, gyesok mil-eobBYEOyo",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Try the wrong answer on purpose",
+      "korean": "틀린 답을 일부러 먼저 써보세요",
+      "transliteration": "TTEULIN DAB-eul ILBURO meonjeo sseuBOSeyo",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Make a metaphor from ordinary chores",
+      "korean": "일상 집안일에서 은유를 만들어봐요",
+      "transliteration": "ILSANG JIBAN-IL-esEo eun-yU-reul MANdeul-eo-bWAYO",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Ask, what if this is magic?",
+      "korean": "이게 마법이면 어떨까, 한번 상상해요",
+      "transliteration": "Ige MABYEP-myeon-eotteolKKA, HANbeon sangSANGhaeyo",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Swap senses, describe it by touch",
+      "korean": "감각을 바꿔서, 촉감으로 설명해봐요",
+      "transliteration": "GAMGAG-eul baKKWOseo, chOG-gam-euro seOL-myeong-haeBWAYO",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Steal a headline idea, then source it",
+      "korean": "카피 문구 아이디어는 가져오되, 출처를 남겨요",
+      "transliteration": "KA-pi mun-gu AI-dee-eo-neun ga-jyeo-o-deo, chul-che-reul NAMKyeoyo",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Write one shocking sentence first",
+      "korean": "엄청 충격적인 한 문장부터 시작해요",
+      "transliteration": "EOM-cheong CHUNG-gyeok-in han munjang-BUTO SI-jak-hae-yo",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Drop your gaze, soften the eyes.",
+      "korean": "고개를 살짝 숙이고 눈을 부드럽게 해요.",
+      "transliteration": "Gogereul saljjak sukigo nuneul budeureopge haeyo.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Feel your breath moving through you.",
+      "korean": "숨이 몸을 지나가는 걸 느껴요.",
+      "transliteration": "Sum-i bomeul jina-ganeun geol neukkyeoyo.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Let your tongue relax, quietly.",
+      "korean": "혀에 힘 빼고 가만히 있어요.",
+      "transliteration": "Hye-e him ppaego gannih-i isseoyo.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Notice your chest rising and falling.",
+      "korean": "가슴이 오르내리는 걸 알아차려요.",
+      "transliteration": "Gaseumi oreunaeneun geol arajchyeoyo.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Unclog your mind, one slow exhale.",
+      "korean": "마음을 비우는 느낌으로 천천히 내쉬어요.",
+      "transliteration": "Mameul biuneun neukkimeuro cheoncheonhi naeshwoyo.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Relax your grip, even on nothing.",
+      "korean": "쥔 손이 있다면 힘을 풀어줘요.",
+      "transliteration": "Jin son-i itttamyeon him-eul puly eo jwo yo.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "Notice where you feel safe right now.",
+      "korean": "지금 안전하다고 느껴지는 곳이 어디예요?",
+      "transliteration": "Jigeum anjeon-hadago neukkyeojineun got-i eodi-eyo?",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I come back to myself, quickly",
+      "korean": "나는 나에게 빨리 돌아와.",
+      "transliteration": "Na-neun na-ege ppalli dol-a-wa.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I rest, then move again",
+      "korean": "나는 쉬었다가 다시 움직여.",
+      "transliteration": "Na-neun swi-eot-tda-ga da-si um-jik-yeo.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "My strength is patience, not speed",
+      "korean": "내 힘은 빠름이 아니라 인내야.",
+      "transliteration": "Nae him-eun ppareum-i ani-ra in-nae-ya.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I stay kind, even under stress",
+      "korean": "나는 스트레스 속에서도 다정함을 지켜.",
+      "transliteration": "Na-neun seu-teu-re-seu sok-e-seo da-jeong-ham-eul ji-kyeo.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I speak up before I explode",
+      "korean": "나는 터지기 전에 말해.",
+      "transliteration": "Na-neun teo-ji-gi jeon-e mal-hae.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I keep my focus when it drifts",
+      "korean": "생각이 흩어져도 다시 집중해.",
+      "transliteration": "Saeng-gak-i heup-eo-jyeo-do da-si jip-ju-kae.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:53:04.119894"
+    },
+    {
+      "english": "I set a time limit, then start",
+      "korean": "시간을 정하고 나서 바로 시작해.",
+      "transliteration": "Si-gan-eul jeong-ha-go na-seo ba-ro si-jak-hae.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:53:04.119894"
     }
   ],
-  "last_updated": "2026-12-18T16:56:34.551790"
+  "last_updated": "2026-12-18T22:53:04.119894"
 }
