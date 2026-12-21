@@ -33569,7 +33569,399 @@
       "transliteration": "meonjeo yeonrakaejuneun ge jinjja gomawo",
       "category": "Friendship",
       "generated_at": "2026-12-20T16:19:50.832068"
+    },
+    {
+      "english": "Breathe, then soften your shoulders.",
+      "korean": "숨을 고르고 어깨 힘을 빼요.",
+      "transliteration": "SUMeul GO RIGO EO-kke HYIMeul BBAE YO.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Keep your focus centered, not scattered.",
+      "korean": "집중은 가운데에 두고, 흩어지지 않게 해요.",
+      "transliteration": "JIPJUNG-eun GAI-DAE E DU GO, HITT-eo JIJI ANKE HA YO.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Walk a little, move your mind.",
+      "korean": "조금 걸으면서 마음도 움직여요.",
+      "transliteration": "JO-GEUM GEOL Eu Myeon SEO MA-eum-do U MIKKyeo YO.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Alternate effort and recovery on purpose.",
+      "korean": "의도적으로 노력과 회복을 번갈아 해요.",
+      "transliteration": "UI-DO-jeok-eu RO-ryeok-gwa HWE-BOK-eul BEON-GAL-ae HA YO.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Drink water, then check your hunger.",
+      "korean": "물 한 잔 마시고, 배고픔을 확인해요.",
+      "transliteration": "MUL HAN JAN MA SHI GO, BAE GO-PUM-eul HWA IN HAE YO.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Balance your posture, relax your hands.",
+      "korean": "자세를 바로 하고, 손에 힘을 풀어요.",
+      "transliteration": "JA-SE-reul BA-RO HA GO, SON-e HYIM-eul PU-REO YO.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Choose one thing to finish first.",
+      "korean": "먼저 하나를 끝내기로 정해요.",
+      "transliteration": "MEON-jeo HA-NA-reul KKEUN- NAE-GI-RO JUNG HAE YO.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I feel butterflies when you text.",
+      "korean": "당신이 문자하면 심장이 두근거려요.",
+      "transliteration": "Dangshini munja hamyeon simjangi DUGEUNgeol-EOyo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Want to grab ramen and catch up?",
+      "korean": "라멘 먹고, 우리 얘기 좀 더 할래요?",
+      "transliteration": "Ramen meokko, uri yegi jom deo hal-laeyo?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "You make me want to dress up.",
+      "korean": "당신 때문에 나 오늘 더 멋있게 하고 나왔어요.",
+      "transliteration": "Dangshini ttaemune na oneul deo meos-itge hago na-wasseo-yo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Can we trade love songs after this?",
+      "korean": "이따가 사랑 노래로 서로 추천해줄래요?",
+      "transliteration": "Itta-ga sarang noraelo seoro chu-cheonhae-jullae-yo?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I’m curious what you’re like on weekends.",
+      "korean": "주말엔 어떤 스타일인지 정말 궁금해요.",
+      "transliteration": "Jumal-en eotteon seutailinji jeongmal gung-geum-haeyo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Hold my hand, just for a minute.",
+      "korean": "잠깐만 손 잡아줄래요?",
+      "transliteration": "Jam-kkamman son jab-a-jul-lae-yo?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Tell me the movie you’d rewatch.",
+      "korean": "몇 번이고 다시 보고 싶은 영화는 뭐예요?",
+      "transliteration": "Myeot beon-igo dasi bogo sipeun yeonghwan-neun mwo-ye-yo?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Could I get the bill now?",
+      "korean": "계산서 바로 드릴까요?",
+      "transliteration": "Gyesanseo baro deullikkkayo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Where do I order from today?",
+      "korean": "주문은 어디에서 해요?",
+      "transliteration": "Jumuneun eodi-eso haeyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "How long is the wait?",
+      "korean": "얼마나 기다려야 해요?",
+      "transliteration": "Eolmana gidaryeoyah haeyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Is there fish sauce in this?",
+      "korean": "이 메뉴에 액젓이 들어가요?",
+      "transliteration": "I menyue aejeoti deul-eogayo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Can I substitute for rice noodles?",
+      "korean": "쌀국수로 바꿀 수 있어요?",
+      "transliteration": "Ssalkukssuro bakkul su isseoyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Do you have room for substitutions?",
+      "korean": "다른 재료로 바꿔드릴 수 있어요?",
+      "transliteration": "Dareun jaeryoro bakkyeodeul su isseoyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "What sauces come with it?",
+      "korean": "이거랑 같이 나오는 소스가 뭐예요?",
+      "transliteration": "Igeorang gati nanoneun sosa-ga mwoyeyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I take weekend hikes solo.",
+      "korean": "주말에 혼자 가벼운 산책을 해요.",
+      "transliteration": "JUMAL-e HONJA GA-byEOUN SANCHAEG-eul HAEyo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I bake something new after work.",
+      "korean": "퇴근하고 나면 새로운 빵을 구워요.",
+      "transliteration": "TWEGUN-hago NAMyeon SAE-ROUN PPANG-eul GUWeo-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I play board games with friends.",
+      "korean": "친구들이랑 보드게임을 자주 해요.",
+      "transliteration": "CHINGU-deu-rang BO-deu GEIM-eul JA-ju HAEyo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I brew tea and read slowly.",
+      "korean": "차를 우려서 천천히 책을 읽어요.",
+      "transliteration": "CHA-reul URYEo-SEo CHEON-cheON-hi CHAEG-eul IL-eo-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I go to a public sauna.",
+      "korean": "가끔 공중사우나에 가요.",
+      "transliteration": "GAKKUM GONG-jUNG SAU-na-e GA-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I practice photography on my walks.",
+      "korean": "산책하면서 사진 연습을 해요.",
+      "transliteration": "SAN-CHAEK-ha-myeon SEO SAJIN YEON-SU-b-eul HAEyo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I try new ramen shops alone.",
+      "korean": "혼자 라멘 가게를 자주 찾아가요.",
+      "transliteration": "HON-ja RA-meN-ga-ge-reul JA-ju CHAJ-A-ga-yo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Let’s confirm the scope first, right?",
+      "korean": "범위를 먼저 확정할까요, 맞죠?",
+      "transliteration": "Beomwireul meonjeo hwaksanhalkkayo, majjyo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "What should we leave out?",
+      "korean": "우리는 뭘 빼야 할까요?",
+      "transliteration": "Urineun mweol ppaeya halkkayo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Let’s list the tasks we need.",
+      "korean": "필요한 작업을 먼저 적어봅시다.",
+      "transliteration": "Piryohan jak-eop-eul meonjeo jeog-eobopsida.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Who will own the next step?",
+      "korean": "다음 단계는 누가 맡을까요?",
+      "transliteration": "Daeum dandeyneun nuga mat-eulkka yo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Let’s set success criteria together.",
+      "korean": "성공 기준을 같이 정해봅시다.",
+      "transliteration": "Seong-gong gi-jun-eul gachi jeonghaebopsida.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "What resources do we already have?",
+      "korean": "이미 가진 자원이 뭐가 있나요?",
+      "transliteration": "I mi j in cha-woni mwoga innayo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Let’s check risks, then assign fixes.",
+      "korean": "리스크를 먼저 보고, 해결책도 정합시다.",
+      "transliteration": "Riseukeureul meonjeo bogo, haegyeolchaekdo jeonghamshida.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I'd like to pay my bill here.",
+      "korean": "여기서 공과금을 낼 수 있어요.",
+      "transliteration": "Yogiseo KONG-gwa-geum-eul nael su isseoyo.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Can I transfer money to my friend?",
+      "korean": "친구에게 송금할 수 있어요?",
+      "transliteration": "Chingu-ege SONG-geum-hal su isseoyo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "How do I pay using my bank app?",
+      "korean": "뱅킹 앱으로 결제하려면 어떻게 해요?",
+      "transliteration": "Baeng-king aep-euro GYEL-je-ha-ryeomyeon eotteoke haeyo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Where can I buy bank cashier checks?",
+      "korean": "어디에서 수표를 살 수 있어요?",
+      "transliteration": "Eodi-e-seo SU-pyo-reul sal su isseoyo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I need to change my account details.",
+      "korean": "계좌 정보를 바꾸고 싶어요.",
+      "transliteration": "Gye-jwa jeong-bo-reul bak-ku-go sipeo-yo.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Can I check my balance by phone?",
+      "korean": "전화로 잔액을 확인할 수 있어요?",
+      "transliteration": "Jeon-hwa-ro jan-aeg-eul hwa-in-hal su isseoyo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "How long until this deposit clears?",
+      "korean": "이 입금은 언제부터 확인돼요?",
+      "transliteration": "I ip-geum-eun eon-je-bu-teo hwa-in-doe-yo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I water the plants in the morning.",
+      "korean": "아침에 내가 화분에 물을 줘.",
+      "transliteration": "achim-e naega hwapun-e mul-eul jwo",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Dad and I go grocery shopping together.",
+      "korean": "아빠랑 나 같이 장 보러 가.",
+      "transliteration": "appa-rang na gachi jang boreo ga",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "We leave keys in the bowl, always.",
+      "korean": "우린 열쇠를 항상 그 그릇에 둬.",
+      "transliteration": "ulin yeolswa-reul hangsang geu geureus-e dwo",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Mom sings while she cooks, really.",
+      "korean": "엄마는 요리하면서 노래까지 불러.",
+      "transliteration": "eomma-neun yorihamyeonseo norae-kka ji bulleo",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I hang coats on the hooks by the door.",
+      "korean": "현관 앞 옷걸이에 외투를 걸어.",
+      "transliteration": "hyeon-gwan ap otgeori-e oe-tu-reul georeo",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "We keep laundry detergent under the sink.",
+      "korean": "세제는 싱크대 밑에 둬.",
+      "transliteration": "seje-neun sink-keu dae mit-e dwo",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "My brother cleans his room without being asked.",
+      "korean": "오빠는 말 안 해도 자기 방을 치워.",
+      "transliteration": "oppa-neun mal an hae-do jagi bang-eul chiwo",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Hi, it’s about the order",
+      "korean": "안녕하세요, 주문 건으로 전화드렸어요.",
+      "transliteration": "annyeonghaseyo, jumun geon-euro jeonhwadeuryeosseoyo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Are you free for a quick call?",
+      "korean": "잠깐 통화 가능하세요?",
+      "transliteration": "jamkkan tonghwa ganeunghaseyo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I’m calling to confirm the change",
+      "korean": "변경된 내용 확인하려고 전화드려요.",
+      "transliteration": "byeongyeongdoen naeyong hwaginryeokharyeo jeonhwadeoryeoyo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Can you call me back, please?",
+      "korean": "저에게 다시 전화 주실 수 있어요?",
+      "transliteration": "je-ege dasi jeonhwa jusil su isseoyo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "I missed your call, sorry",
+      "korean": "전화 주셨는데 못 받았어요, 죄송해요.",
+      "transliteration": "jeonhwa jusyeonneunde mot badasseoyo, joesonghaeyo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "Please let me know ASAP",
+      "korean": "가능한 빨리 알려주세요.",
+      "transliteration": "ganenghan ppalli allyeojuseyo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T20:27:39.552798"
+    },
+    {
+      "english": "The line is bad, can you repeat?",
+      "korean": "통화가 좀 끊기는데, 다시 말씀해 주실래요?",
+      "transliteration": "tonghwaga jom kkeonggineunde, dasi malsumhae jusilraeyo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T20:27:39.552798"
     }
   ],
-  "last_updated": "2026-12-20T16:19:50.832068"
+  "last_updated": "2026-12-21T20:27:39.552798"
 }
