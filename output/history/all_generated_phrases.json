@@ -34745,7 +34745,399 @@
       "transliteration": "jak-eun han gu-seok-man jeong-ni-hae-yo, ma-eum-i hwak ga-byeo-wo-jyeo-yo",
       "category": "Inspiration",
       "generated_at": "2026-12-23T18:12:44.701008"
+    },
+    {
+      "english": "Which line is for foreigners?",
+      "korean": "외국인 줄이 어디예요?",
+      "transliteration": "oeGUGIn jul-i eo-di-e-yo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Do I need to check bags?",
+      "korean": "수하물은 꼭 부쳐야 해요?",
+      "transliteration": "suha-mul-eun kkok bu-chyeo-ya hae-yo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Is there a café open right now?",
+      "korean": "지금 영업하는 카페 있어요?",
+      "transliteration": "ji-geum yeong-eop-ha-neun ka-pe i-sseo-yo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I’m running late, please help.",
+      "korean": "지금 많이 늦어서, 도와주실 수 있어요?",
+      "transliteration": "ji-geum man-i neu-jseo, do-wa-ju-sil su i-sseo-yo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Can I change my seat assignment?",
+      "korean": "좌석 배정 변경할 수 있어요?",
+      "transliteration": "jwa-seok bae-jung byeon-gyeong-hal su i-sseo-yo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Do you have a baby stroller?",
+      "korean": "유모차 빌릴 수 있어요?",
+      "transliteration": "yu-mo-cha bil-lyeol su i-sseo-yo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Is this the right terminal for my flight?",
+      "korean": "제 비행기 터미널이 맞아요?",
+      "transliteration": "je bi-haeng-gi teo-mi-nal-i ma-jay-o?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Yes, but let’s keep it flexible.",
+      "korean": "네, 근데 유연하게 가자.",
+      "transliteration": "ne, geun-de yu-yeon-hae-gi-ja",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I agree, especially with this part.",
+      "korean": "이 부분은 특히 동의해요.",
+      "transliteration": "i bu-bun-eun teuk-hi DONG-ui-hae-yo",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I like it, go ahead and try.",
+      "korean": "좋아요, 한 번 해봅시다.",
+      "transliteration": "jo-a-yo, han beon hae-bob-si-da",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I’m not convinced at all.",
+      "korean": "전혀 못 믿겠어요.",
+      "transliteration": "jeon-hyeo mot mi-deu-gi-sseo-yo",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I can’t agree, that seems wrong.",
+      "korean": "그건 동의할 수 없어요, 틀린 것 같아요.",
+      "transliteration": "geon-geon DONG-ui-hal su eop-sseo-yo, tteul-lin geot gat-a-yo",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I hear you, but I disagree.",
+      "korean": "말은 이해되는데, 저는 반대예요.",
+      "transliteration": "mal-eun i-hae-doe-neun-de, jeo-neun ban-dae-ye-yo",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I’m okay with it, no big deal.",
+      "korean": "전 괜찮아요, 크게 문제없어.",
+      "transliteration": "jeon gwaen-chan-a-yo, geu-reo-ke mun-je-op-seo",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Please, go ahead first.",
+      "korean": "먼저 하세요.",
+      "transliteration": "meon-jeo ha-se-yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Take this, it’s for you.",
+      "korean": "이거 당신 드려요.",
+      "transliteration": "i-geo dang-shin deul-lyeo-yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "You remembered my name, wow.",
+      "korean": "내 이름 기억해 줬네, 정말 고마워.",
+      "transliteration": "nae i-reum gi-eok-hae jwoss-ne, jeong-mal go-ma-wo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I appreciate your honesty, truly.",
+      "korean": "정직하게 말해 줘서 고마워.",
+      "transliteration": "jeong-jik-ha-geh mal-hae jwo-seo go-ma-wo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "That was a real comfort.",
+      "korean": "그 말이 진짜 힘이 됐어.",
+      "transliteration": "geu mal-i jin-jja him-i dwae-sseo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Can I help clean up too?",
+      "korean": "정리도 같이 도와줄게요.",
+      "transliteration": "jeong-ni-do gachi do-wa-jul-ge-yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Thanks for covering me earlier.",
+      "korean": "아까 대신 챙겨 줘서 고마워.",
+      "transliteration": "ak-kka dae-sin chaeng-gyeo jwo-seo go-ma-wo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I’ll go in, and be honest.",
+      "korean": "나는 들어가서, 솔직하게 말할 거야.",
+      "transliteration": "Na-neun deo-reo-ga-seo, SOl-jik-hae-ji-mal-hal geoya.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Today I choose brave over safe.",
+      "korean": "오늘은 안전보다 용기를 선택할 거야.",
+      "transliteration": "Oneul-eun AN-jeon-bo-da yong-gi-reul seon-taek-hal ge-oya.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I trust myself to adjust fast.",
+      "korean": "나는 빨리 적응할 수 있어, 스스로를 믿어.",
+      "transliteration": "Na-neun ppal-li jeok-eung-hal su i-sseo, seu-seu-ro-reul mi-deo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I’ll own my opinion, calmly.",
+      "korean": "나는 내 의견을 차분하게 책임질 거야.",
+      "transliteration": "Na-neun nae ui-gyeon-eul cha-bun-ha-ge chae-gim-jil ge-oya.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I move forward, even unsure.",
+      "korean": "확신이 없어도 앞으로 나아갈 거야.",
+      "transliteration": "Hwak-shin-i eop-seo-do ap-eu-ro na-a-gal ge-oya.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I can be quiet, and still sure.",
+      "korean": "조용해도, 자신은 남아 있어.",
+      "transliteration": "Jo-yong-hae-do, ja-shin-eun na-ma i-sseo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I’m allowed to start small.",
+      "korean": "작게 시작해도 괜찮아.",
+      "transliteration": "Jak-ge si-jak-hae-do gwaen-chan-a.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I forgive you, but let’s slow down.",
+      "korean": "용서할게요, 하지만 천천히 하자요.",
+      "transliteration": "yongseo, hajiman CHEONcheonhi HAjayo",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I release the blame, not the lesson.",
+      "korean": "책임은 내려놓고, 배움은 남겨요.",
+      "transliteration": "chaegwim-eun naeryeonoKgo, baeum-eun NAMGWEOyo",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I hear you, and I’m choosing calm.",
+      "korean": "말을 들었어요, 이제는 차분하게 갈게요.",
+      "transliteration": "malleul DEUREOSSEOyo, ijeuneun CHA-bunhage GALgeyo",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Let’s stop arguing and start healing.",
+      "korean": "싸우는 건 멈추고, 치유로 가요.",
+      "transliteration": "ssa-uneun geon meomchu-go, CHIU-ro gayo",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "I’ll forgive, and ask for respect.",
+      "korean": "용서하되, 존중은 꼭 지켜 주세요.",
+      "transliteration": "yongseo-hadeo, jonJUNG-eun kkok jiKyeo juseyo",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Your apology matters, I can move on.",
+      "korean": "사과는 진심으로 느껴요, 저도 놓을게요.",
+      "transliteration": "saGWA-neun jinSIM-euro NUKKyeoayo, jeodo noseulgeyo",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "No more tension, I want kindness.",
+      "korean": "더는 긴장하지 말고, 다정하게 해요.",
+      "transliteration": "deo-neun ginJANGhaji MALKGo, daJONGhage haeyo",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Soften your jaw, release grit",
+      "korean": "턱을 부드럽게, 이를 꽉 깨물지 말아요",
+      "transliteration": "Jaw , ILeul KkAK kkEmUlJi MAraoYo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Relax your forehead, lift your focus",
+      "korean": "이마에 힘을 풀고, 시선을 부드럽게 올려요",
+      "transliteration": "Imae Himeul PURUgo, Siseon-eul BUDeUreobge OLlyeoYo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Feel both feet steady on floor",
+      "korean": "발바닥으로 바닥을 딛고, 지금 균형을 느껴요",
+      "transliteration": "Balbadak-euro Badak-eul DITGo, Jigeum GyunHyeong-eul NhyokkyoYo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Let your belly expand on inhale",
+      "korean": "숨 들이마실 때 배가 부풀어 오르는 걸 느껴요",
+      "transliteration": "Sum DeuImaSIl Ttae Bae-ga BUpuReo OLLeuNneun Geol NhyokkyoYo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Exhale through your mouth, quietly",
+      "korean": "입으로 조용히 길게 내쉬어 봐요",
+      "transliteration": "Ibeuro JO YongHi GilGe NaeShIeo BwaYo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Unclench your eyebrows right now",
+      "korean": "눈썹에 힘을 풀어, 찡그린 표정을 잠깐 내려요",
+      "transliteration": "NunSseop-e Himeul PURUeo, JjingGirin PyoJang-eul JAMGKan NaeryeoYo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Name five things you see",
+      "korean": "지금 보이는 것 다섯 가지를 떠올려요",
+      "transliteration": "Jigeum Boineun Geot Da-seot GaJi-reul Tteo-OllyeoYo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Switch mediums, keep the goal.",
+      "korean": "매체만 바꿔도 목표는 같아요.",
+      "transliteration": "maecheMAN baKWO do mokPYOng-eun gat-a-yo",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Write the title last, trust it.",
+      "korean": "제목은 맨 마지막에 붙여요, 신뢰하며.",
+      "transliteration": "jeMOG-eun maen majimak-e bUTEO-yo, sin-ha-myeo",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Start with the opposite of safe.",
+      "korean": "안전한 것의 반대로 먼저 가봐요.",
+      "transliteration": "an-jeon-han geos-ui ban-dae-ro meon-jeo ga-bwa-yo",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Turn silence into a design choice.",
+      "korean": "멈춤을 디자인 선택으로 바꿔요.",
+      "transliteration": "meom-chum-eul di-za-in seon-taek-euro ba-KKwo-yo",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Make one tiny experiment today.",
+      "korean": "오늘 딱 하나, 작은 실험만 해봐요.",
+      "transliteration": "o-neul ttak ha-na, ja-kkeun sil-heom-man hae-bwa-yo",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Steal a feeling from a song.",
+      "korean": "노래 한 곡의 감정에서 훔쳐오세요.",
+      "transliteration": "nae-ra han gog-ui gam-jeong-e-seo humeo-Oh-seo-yo",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Describe it using weather words.",
+      "korean": "날씨 단어로 생각을 묘사해봐요.",
+      "transliteration": "nal-ssi dan-EO-ro saeng-gag-eul myo-sa-hae-bwa-yo",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "What price is it in-store?",
+      "korean": "매장에서는 얼마예요, 지금?",
+      "transliteration": "maejang-eun eolma-eyo, JIGEUM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Can I use this discount card?",
+      "korean": "이 할인카드로 결제할 수 있어요?",
+      "transliteration": "i halin-kadeuro gyeoljehal su isseoyo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Do you have price matching?",
+      "korean": "다른 데랑 가격 맞춰주나요?",
+      "transliteration": "dareun den-rang gakkyeok matchwo-juna-yo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Are there extra charges for taxes?",
+      "korean": "세금은 가격에 포함돼요?",
+      "transliteration": "segeum-eun gakkyeoge po-ham dwae-yo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Does this include the bag?",
+      "korean": "이거, 봉투도 포함이에요?",
+      "transliteration": "igeo, bongtu-do po-ham-ie-se-yo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Can I see the final total?",
+      "korean": "총액이 얼마인지 한 번만 볼 수 있어요?",
+      "transliteration": "chong-aeg-i eolmangi han beonman bol su isseoyo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T17:57:15.206776"
+    },
+    {
+      "english": "Is it cheaper if I buy two?",
+      "korean": "두 개 사면 더 싸요?",
+      "transliteration": "du gae sa-myeon deo ssa-yo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T17:57:15.206776"
     }
   ],
-  "last_updated": "2026-12-23T18:12:44.701008"
+  "last_updated": "2026-12-24T17:57:15.206776"
 }
