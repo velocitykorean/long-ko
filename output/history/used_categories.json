@@ -1511,7 +1511,39 @@
     {
       "category": "Hope",
       "date": "2026-12-26"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-27"
     }
   ],
-  "last_updated": "2026-12-26T16:59:58.467376"
+  "last_updated": "2026-12-27T17:31:42.435514"
 }
