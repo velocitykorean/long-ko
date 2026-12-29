@@ -36705,7 +36705,399 @@
       "transliteration": "Jajonsim i anira, nae eoneoji rul jikyeo.",
       "category": "Wisdom",
       "generated_at": "2026-12-28T21:42:48.730156"
+    },
+    {
+      "english": "Tell me your main reason first.",
+      "korean": "먼저 핵심 이유가 뭐예요,",
+      "transliteration": "meonjeo haeksim iyuga mwoyeyo,",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "What’s the purpose of this plan?",
+      "korean": "이 계획의 목적이 뭐예요,",
+      "transliteration": "i gyehoek-ui mokjeok-i mwoyeyo,",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I’m here for one clear thing.",
+      "korean": "난 딱 한 가지 목적이에요,",
+      "transliteration": "nan ttak han gaji mokjeog-ieyo,",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Say it plainly, what do you want?",
+      "korean": "솔직히, 목적이 뭐예요,",
+      "transliteration": "soljiki, mokjeog-i mwoyeyo,",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Before we start, align on purpose.",
+      "korean": "시작하기 전에 목적을 맞춰요,",
+      "transliteration": "sijak-hagi jeone mokjeogeul matchwo-yo,",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "What’s the end you’re aiming at?",
+      "korean": "어디까지 가려는 건지 목적이 뭔가요,",
+      "transliteration": "eodi-kka-ji garyeoneun geonji mokjeog-i mwonga-yo,",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Help me understand the why behind it.",
+      "korean": "이걸 하는 이유를 알고 싶어요,",
+      "transliteration": "igeol haneun iyureul algo sipeosseo,",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I feel lonely in a crowd.",
+      "korean": "사람들 속인데도 외로워.",
+      "transliteration": "SA-ram-tul-sok-in-de-do OE-RO-WA.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "My heart is pounding, a little.",
+      "korean": "가슴이 살짝 쿵쾅거려.",
+      "transliteration": "GA-sum-i SAL-jjak KUNG-kang-geo-ryeo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I’m strangely calm after that.",
+      "korean": "저 말 듣고 나서 이상하게 차분해졌어.",
+      "transliteration": "jeo mal deut-go na-seO I-sang-ha-ge CHA-bun-hae-jyeosseo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "That joke made me laugh anyway.",
+      "korean": "그 농담 들으니 그래도 웃음이 나왔어.",
+      "transliteration": "geu nong-dam deu-reu-ni GEU-rae-do US-sum-i na-wat-sseo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I feel proud of finishing that.",
+      "korean": "그거 끝내서 뿌듯해.",
+      "transliteration": "geu-geo kkeut-nae-se BPU-deu-sae.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I’m jealous, and I hate it.",
+      "korean": "나도 모르게 좀 질투가 나와.",
+      "transliteration": "na-do mo-reu-ge JOM jil-tu-ga na-wa.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I feel frustrated, not angry.",
+      "korean": "화는 아닌데, 답답해.",
+      "transliteration": "Hwa-neun an-in-de, DAP-dap-hae.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Thank you for being there for me.",
+      "korean": "내 곁에 있어 줘서 고마워.",
+      "transliteration": "nae gyeote isseo jwo-seo GOma-wo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I really needed your calm support.",
+      "korean": "당장 필요했던 차분한 도움이었어.",
+      "transliteration": "dangjang piryoh-aetdeon CHABUNHAN doumi-yeosseo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Thank you for making things smoother.",
+      "korean": "일이 훨씬 매끄러워졌어, 고마워.",
+      "transliteration": "ili hwolssin MAE-kkeu-reo-jyeo-sseo GOma-wo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Your kindness showed up when it counted.",
+      "korean": "그때 네 친절이 정말 큰 힘이 됐어.",
+      "transliteration": "geuttae ne CHIN-jeol-i jeongmal keun him-i dwae-sseo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I’m grateful you remembered my request.",
+      "korean": "내가 말한 부탁, 잊지 않고 챙겨줘서 고마워.",
+      "transliteration": "nae-ga mal-han BUT-ak, it-ji an-kko chaeng-gyeo-jwo-seo GOma-wo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Thank you for the quick clarification.",
+      "korean": "바로 정리해 줘서 이해가 됐어, 고마워.",
+      "transliteration": "ba-ro JUNG-rihae jwo-seo i-hae-ga dwae-sseo GOma-wo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I feel lighter, thanks to you.",
+      "korean": "네 덕분에 마음이 한결 가벼워졌어.",
+      "transliteration": "ne duk-bun-e ma-eum-i han-gyeol ga-byeo-wosseo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "What’s your name, if you don’t mind?",
+      "korean": "성함이 어떻게 되세요, 괜찮으시면요?",
+      "transliteration": "seonghami eotteoke dwaeseyo, gwaenchanhsimyeon-yo?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I’ve been meaning to say hello.",
+      "korean": "인사드리고 싶었어요, 정말요.",
+      "transliteration": "insa-deul-go sip-eosseoyo, jeongmallyeoyo.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Nice to meet you, how’s your day?",
+      "korean": "만나서 반가워요, 오늘은 어때요?",
+      "transliteration": "man-naseo bangawoyo, oneul-eun eottaeyo?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Did we meet through a mutual friend?",
+      "korean": "혹시 공통된 지인 통해서 만난 적 있나요?",
+      "transliteration": "hokshi gongtongdoen jiin deureo mann-an jeok itnayo?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I saw you over there, I had to say hi.",
+      "korean": "저기서 보고, 반갑게 인사하고 싶었어요.",
+      "transliteration": "jeogi-seo bogo, bangapge insa sip-eosseoyo.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Before we talk, can I shake hands?",
+      "korean": "대화하기 전에, 악수해도 될까요?",
+      "transliteration": "daehwa-ha-gi jeone, ak-su-haedo doelkkayo?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Let’s both take a seat, yeah?",
+      "korean": "우리 같이 앉을까요, 여기 괜찮아요.",
+      "transliteration": "uri gachi anjeulkkayo, yeogi gwaenchanh-ayo.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I m kinda pressed for time",
+      "korean": "나 지금 좀 시간 없어서",
+      "transliteration": "Na JI-geum Jom SHi-gan EOP-SSEO",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "That s a little sus, not gonna lie",
+      "korean": "그거 좀 수상해, 솔직히",
+      "transliteration": "Geu-geo Jom SU-sang-hae, SOL-jik-hi",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I m so down, for real though",
+      "korean": "나 진짜 간다, 진짜로",
+      "transliteration": "Na JIN-jja GAN-da, JIN-jja-ro",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Let s not overdo it, okay",
+      "korean": "너무 과하진 말자, 오케이",
+      "transliteration": "Neo-mu Gwa-ha-jin Mal-ja, O-kei",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "You read my mind, honestly",
+      "korean": "너 진짜 내 마음 알지",
+      "transliteration": "Neo JIN-jja Na Ma-eum AL-ji",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I m gonna play it cool",
+      "korean": "나 일단 쿨하게 해볼게",
+      "transliteration": "Na IL-dan KUL-ha-ge Hae-bol-ge",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "That s not my vibe today",
+      "korean": "오늘은 그 분위기 별로야",
+      "transliteration": "O-neul-eun Geu Bun-wi-gi BEOl-lo-ya",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Is the pharmacy open now?",
+      "korean": "지금 약국 문 열었나요?",
+      "transliteration": "Jigeum yakguk mun yeol-eossnayo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I want generic medicine instead",
+      "korean": "비슷한 성분으로 제네릭 주세요.",
+      "transliteration": "Bisut-han seongbun-euro j-en-erik juseyo.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Does this medicine cause drowsiness?",
+      "korean": "이 약 먹으면 졸려요?",
+      "transliteration": "I yak meok-eumyeon jollyeo-yo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I forgot my medicine today",
+      "korean": "오늘 약을 못 챙겼어요.",
+      "transliteration": "Oneul yageul mot chaenggyeosseoyo.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Can you explain how to use the inhaler?",
+      "korean": "흡입기는 어떻게 써요?",
+      "transliteration": "Heubip-gi-neun eotteoke sseo-yo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I need a copy of my prescription",
+      "korean": "처방전 사본 받을 수 있어요?",
+      "transliteration": "Cheobangjeon sa-bon bad-eul su isseoyo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Can you check my insurance coverage?",
+      "korean": "보험 적용되나요?",
+      "transliteration": "Boheom jeop- t-doenayo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Answer that sudden why today.",
+      "korean": "그 갑자기 든 왜, 오늘 답해 봐.",
+      "transliteration": "Geu gapjagi deun wae, ONEUL dabha bwa.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Follow the odd thought, just once.",
+      "korean": "이상한 생각이 오면, 한 번만 따라가 봐.",
+      "transliteration": "Isanghan saenggaki omyeon, HAN beonman ttara-ga bwa.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Keep a notebook by your bed.",
+      "korean": "침대 옆에 노트 하나 둬.",
+      "transliteration": "Chimdae yeop-e noteu hana dwae.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Text a friend a new idea.",
+      "korean": "친구한테 새 아이디어 하나 보내.",
+      "transliteration": "Chinguhante sae aidee-uhana bonae.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Read one paragraph, then move.",
+      "korean": "문단 한 개만 읽고, 바로 움직여.",
+      "transliteration": "Mundan han gaeman ilko, BAREO umjigyeo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Make a playlist for rainy days.",
+      "korean": "비 오는 날용 플레이리스트 만들어.",
+      "transliteration": "Bi oneun nal-yong peulleee-ristu mandeureo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Change your wallpaper, feel new energy.",
+      "korean": "배경화면을 바꿔, 에너지 확 올라와.",
+      "transliteration": "Baegyeonghwameon-eul bakkwo, ENerji hwak orala-wa.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I can do it again, quietly.",
+      "korean": "조용히라도 다시 할 수 있어.",
+      "transliteration": "Jo-YONG-hi-ra-do Da-SI Hal Su I-sseo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Small progress counts today.",
+      "korean": "오늘은 작은 진전도 인정해.",
+      "transliteration": "Oneul-eun Ja-kkeun Jin-Jeon-do In-Jeong-hae.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I stay steady, even late.",
+      "korean": "늦어도 마음은 흔들지 말자.",
+      "transliteration": "Jeu-deo-do Ma- eum-eun HUN-DUL-ji Mal-ja.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I’ll practice past the awkward part.",
+      "korean": "어색한 구간도 연습해.",
+      "transliteration": "Eo-sa-kan Gu-Gan-do Yeon-seup-hae.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I keep going with one breath.",
+      "korean": "한 번 숨 쉬고, 계속 가.",
+      "transliteration": "Han Beon Sum Swi-go, Kye-sok Ga.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "Even messy, I finish the round.",
+      "korean": "엉망이어도 한 라운드는 끝낸다.",
+      "transliteration": "Eong-Mang-I-eo-do Han Ra-un-deun Kkeut-naen-da.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T19:05:47.420446"
+    },
+    {
+      "english": "I don’t negotiate with quitting.",
+      "korean": "그만두자는 말에 안 져.",
+      "transliteration": "Geu-man-du-ja-neun Ma-re An Jyeo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T19:05:47.420446"
     }
   ],
-  "last_updated": "2026-12-28T21:42:48.730156"
+  "last_updated": "2026-12-29T19:05:47.420446"
 }
