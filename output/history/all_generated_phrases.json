@@ -38273,7 +38273,399 @@
       "transliteration": "",
       "category": "Inner Peace",
       "generated_at": "2027-01-01T19:02:12.413600"
+    },
+    {
+      "english": "Track one skill, not everything",
+      "korean": "한 가지 실력만 계속 추적해 봐요.",
+      "transliteration": "Han gaji silryeokman gyesok chuJeok hae bwa yo.",
+      "category": "Growth",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Upgrade one sentence you already use",
+      "korean": "자주 쓰는 표현 하나를 더 다듬어 보세요.",
+      "transliteration": "Jaju sseoneun pyoHyeon hana-reul deo da-dumeo bo-se-yo.",
+      "category": "Growth",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Say it slower, then speed up",
+      "korean": "천천히 말해 보고, 그다음 빨라져요.",
+      "transliteration": "Cheon-cheon-hi malhae bo-go, geu-da-eum pbal-la-jyeo-yo.",
+      "category": "Growth",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Practice with one minute of courage",
+      "korean": "용기 한 분량만, 일 분만 연습해요.",
+      "transliteration": "Yong-gi han bun-ryang-man, il bunman yeon-seup hae-yo.",
+      "category": "Growth",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Let your ears lead, not your eyes",
+      "korean": "눈 말고 귀가 먼저 알아차리게 해요.",
+      "transliteration": "Nun malgo gwi-ga meon-jeo a-ra-cha-ri-ge hae-yo.",
+      "category": "Growth",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Ask why, then try a new way",
+      "korean": "왜인지 먼저 생각해 보고, 다른 방법으로 해 봐요.",
+      "transliteration": "Wae-in-ji meon-jeo saeng-gak-hae bo-go, da-reun bang-bbeob-euro hae bwa-yo.",
+      "category": "Growth",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Keep going when the topic feels hard",
+      "korean": "어려운 날에도 멈추지 말고 이어 가요.",
+      "transliteration": "Eo-ryeou-nal-e-do meom-chu-ji mal-go i-eo ga-yo.",
+      "category": "Growth",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I need a desk login reset.",
+      "korean": "데스크 로그인 재설정이 필요해요.",
+      "transliteration": "desk rOgin jaeseljETshi pilyohaeyo.",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Can you update my task board?",
+      "korean": "내 작업 보드 업데이트해 주실 수 있어요?",
+      "transliteration": "nae jagubO eobdeiteu hae jusil su isseoyo?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Who owns this client request?",
+      "korean": "이 고객 요청은 누가 담당해요?",
+      "transliteration": "i goegok yocheong-eun nuga damdanghaeyo?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I’m on my way to the office.",
+      "korean": "사무실에 곧 도착할게요.",
+      "transliteration": "samuSIl-e got dochakalgeyo.",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Let’s confirm the meeting location.",
+      "korean": "미팅 장소를 확인해 볼까요?",
+      "transliteration": "miting jangso-reul hwaginhae bolkkayo?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Could you print this for me?",
+      "korean": "이거 제게 출력해 주실 수 있어요?",
+      "transliteration": "igeo jege chulryeok-hae jusil su isseoyo?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I’ll draft the agenda for tomorrow.",
+      "korean": "내일 회의 안건 초안 만들게요.",
+      "transliteration": "naeil hoeui angEON chOan mandeulgeyo.",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I try a new playlist on Sundays.",
+      "korean": "일요일마다 새로운 플레이리스트를 들어요.",
+      "transliteration": "il YO il ma da sae lo un peul LE lis teu reul DEU reo yo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I write small goals for the week.",
+      "korean": "이번 주 목표를 작게 적어두곤 해요.",
+      "transliteration": "i beon JU mo kyo reul jak geu jeo keo du gon hae yo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I journal one song that moves me.",
+      "korean": "나를 흔드는 노래 한 곡만 적어요.",
+      "transliteration": "na reul heun deur neun no rae han gok man jeo geo yo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I meet a friend for coffee chats.",
+      "korean": "친구랑 커피 마시며 수다 떨어요.",
+      "transliteration": "chin gu rang keo pi ma shi myeo SU da tte eo ryo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I practice Korean with a language exchange.",
+      "korean": "언어 교환 모임에서 한국어를 연습해요.",
+      "transliteration": "eon eo gyo hwan mo im e seo han gu geo reul yeon seup hae yo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I watch one drama episode, no scrolling.",
+      "korean": "드라마 한 편만 보고, 스크롤은 안 해요.",
+      "transliteration": "deu ra ma han pyeon man bo go, seu keu rol eun an hae yo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I bake bread dough and feel proud.",
+      "korean": "반죽을 빚어 빵이 부풀면 정말 뿌듯해요.",
+      "transliteration": "ban ju geul bit eo ppang i bu po ul myeon jeong mal ppu deut hae yo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "It’s Minji, calling about the schedule",
+      "korean": "안녕하세요 민지예요, 일정 때문에 전화했어요",
+      "transliteration": "Annyeonghaseyo MINJI-eyo, Iljeong ttun-e ttaemune jeonhwahae-sseoyo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I got your message, thank you",
+      "korean": "메시지 받았어요, 고마워요",
+      "transliteration": "Mesi-ji bat-asseo-yo, GOMAWEOYO",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Can you read this message aloud?",
+      "korean": "이 메시지, 지금 읽어 주실 수 있어요?",
+      "transliteration": "I mesi-ji, JIGEUM il-eo jusil su isseo-yo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Are you driving right now, call later?",
+      "korean": "지금 운전 중이에요? 나중에 전화해도 돼요",
+      "transliteration": "JIGEUM UNJEON jung-i-e-yo? NAJUNG-e jeonhwahae-do dwae-yo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I can’t talk, but please text me",
+      "korean": "통화는 어렵고, 문자로만 부탁드릴게요",
+      "transliteration": "Tonghwas-neun eoryeop-go, Munja-ro-man butakdeuril-kke-yo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Could you send a quick status update?",
+      "korean": "진행 상황, 간단히 보내줄 수 있어요?",
+      "transliteration": "Jinhaeng sanghwang, GANDAN-hi bonae-jul su isseo-yo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I’m outside, where are you?",
+      "korean": "나 지금 밖에 있어요, 어디예요?",
+      "transliteration": "Na JIGEUM bakke isseo-yo, EODI-ye-yo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I put my shoes by the door.",
+      "korean": "신발은 현관에 가지런히 놓아요.",
+      "transliteration": "SHIN-bal-eun HYEON-gwan-e KA-i-reon-hi NO-a-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I grab my water bottle and head out.",
+      "korean": "물병 챙겨서 바로 나가요.",
+      "transliteration": "mul-byeong CHAENG-gyeo-seo BA-ro na-a-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I make breakfast while the kettle boils.",
+      "korean": "주전자 끓는 동안 아침을 준비해요.",
+      "transliteration": "ju-jeon-ja KIL-neun DONG-an a-chim-eul JUN-bi-hae-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I check email after my first sip.",
+      "korean": "첫 모금 마신 뒤에 이메일을 확인해요.",
+      "transliteration": "cheot mo-gum ma-sin DWI-e e-MAIL-eul HWAK-in-hae-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I lock the door twice, just in case.",
+      "korean": "문 잠그는 거, 혹시 해서 두 번 확인해요.",
+      "transliteration": "mun JAM-geu-neun geoh, hok-si hae-seo DU beon HWAK-in-hae-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I run to the store for one thing.",
+      "korean": "한 가지만 사러 잠깐 마트에 들러요.",
+      "transliteration": "han ga-ji-man SA-reo JAM-kkan ma-teu-e DEUL-reo-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I answer the door with a smile.",
+      "korean": "문 열면 웃는 얼굴로 인사해요.",
+      "transliteration": "mun yeol-myeon UT-neun EOL-gul-ro IN-sa-hae-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Do you have a lunch special?",
+      "korean": "점심 특선 메뉴 있어요?",
+      "transliteration": "JUMSIM TEUKSEON MENYU ISSEOYO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Could I get a kids portion?",
+      "korean": "어린이용으로 주문할 수 있어요?",
+      "transliteration": "EORIN-i-yONG-euro JU-MUN-hal su ISSEOYO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "What drinks do you recommend?",
+      "korean": "마실 것 추천해 주실 수 있어요?",
+      "transliteration": "MA-SIL geot CHU-CHEON-hae jusil su ISSEOYO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Do you serve sparkling water?",
+      "korean": "탄산수 있어요?",
+      "transliteration": "TAN-SAN-su ISSEOYO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I want it less salty, please.",
+      "korean": "덜 짜게 해 주실 수 있어요?",
+      "transliteration": "DEOL JJA-GE hae jusil su ISSEOYO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Can I request extra sauce?",
+      "korean": "소스 더 주세요.",
+      "transliteration": "SO-SEU deo JU-SEYO.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Is there a vegetarian side?",
+      "korean": "채소 반찬도 따로 있어요?",
+      "transliteration": "CHAE-SO BAN-CHAN-do TTARO ISSEOYO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "You show up, no drama.",
+      "korean": "넌 말만이 아니라 행동으로 보여줘,",
+      "transliteration": "Neon malman-i aniya haengdong-euro boyeo-jweo,",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "We grow together, slowly but surely.",
+      "korean": "우리 같이 자라, 천천히라도 확실하게.",
+      "transliteration": "Uli gatchi jara, cheoncheonhi-ra-do hwagsilhage.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Thanks for listening without fixing.",
+      "korean": "고치려 들지 않고 들어줘서 고마워.",
+      "transliteration": "Gochiryeo deulji ango deureojwo-seo goma-wo.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "You remember the small things.",
+      "korean": "넌 사소한 것도 기억해줘.",
+      "transliteration": "Neon sasaohan geotdo gieokhae-jwo.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "You hype me up when I doubt.",
+      "korean": "내가 흔들릴 때, 너는 날 밀어줘.",
+      "transliteration": "Nae-ga heundel ttae, neo-neun nal mileo-jwo.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Even after long gaps, we're us.",
+      "korean": "오랜만이어도, 우린 그대로 우리야.",
+      "transliteration": "O-raenman-ieodo, urin geudaero uri-ya.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I love how you keep it real.",
+      "korean": "너는 꾸밈없이 솔직해서 좋아.",
+      "transliteration": "Neoneun kkumib-eopsi sol-jik-haeseo jo-a.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Want to meet under the streetlights?",
+      "korean": "가로등 아래에서 만나자, 어때?",
+      "transliteration": "garodeung araeeseo mannajwa, EOTTE?",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "I brought flowers, keep it secret.",
+      "korean": "꽃 가져왔어, 비밀로 하자.",
+      "transliteration": "kkot gajyeowasseo, BIMILLO hAJA.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Karaoke tonight, you pick the songs.",
+      "korean": "오늘 노래방 가자, 노래는 네가 골라.",
+      "transliteration": "oneul noraebang gaja, noraeneun nEga gOLla.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "No agenda, just us and snacks.",
+      "korean": "계획 없어도 돼, 우리랑 간식만 있자.",
+      "transliteration": "gyehoek eopseo do dwae, uRIRang gansikman itjA.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Hold me close, I’ll be your warm.",
+      "korean": "나한테 기대, 따뜻하게 해줄게.",
+      "transliteration": "nahante gie dae, ttatteuthage hae jUlge.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Let’s try that hidden dessert spot.",
+      "korean": "거기 숨은 디저트 맛집, 가볼까?",
+      "transliteration": "geogi sumeun dijeoteu matjip, gABolkkA?",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-02T17:33:44.928374"
+    },
+    {
+      "english": "Text me when you’re done, please.",
+      "korean": "끝나면 나한테 전화해줘, 응.",
+      "transliteration": "kkeunnamyeon nahante jeonhwahaejwo, eung.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-02T17:33:44.928374"
     }
   ],
-  "last_updated": "2027-01-01T19:02:12.413600"
+  "last_updated": "2027-01-02T17:33:44.928374"
 }
